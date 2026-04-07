@@ -1,0 +1,95 @@
+/* =========================
+   BLOG CARD CONTAINER
+========================= */
+.blog-card {
+  border: 1.5px solid #1a1a1a;
+  border-radius: 20px;
+  background: #fff;
+  padding: 12px;
+  box-shadow: 7px 7px 0px #000;
+  cursor: pointer;
+
+  /* ❌ removed transform animation */
+  transition: box-shadow 0.18s ease;
+}
+
+/* ❌ REMOVE movement */
+.blog-card:hover {
+  box-shadow: 7px 7px 0px #000; /* same as default (no change) */
+}
+
+/* ❌ REMOVE click push effect */
+.blog-card:active {
+  box-shadow: 7px 7px 0px #000;
+}
+
+/* =========================
+   IMAGE WRAPPER
+========================= */
+.blog-card__img-wrapper {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* Image */
+.blog-card__img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  /* ✅ smooth zoom */
+  transition: transform 0.3s ease;
+}
+
+/* ✅ ONLY image zoom on hover */
+.blog-card__img-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+.blog-card__body {
+  padding: 14px 6px 6px;
+}
+
+/* Title */
+.blog-card__title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #0f0f0f;
+  letter-spacing: -0.01em;
+  margin-bottom: 6px;
+  transition: text-decoration 0.2s ease-in-out;
+}
+
+.blog-card__title:hover {
+  text-decoration: underline;
+}
+
+/* Description */
+.blog-card__desc {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.6;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Read Time */
+.blog-card__read-time {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #c026d3;
+
+  padding-top: 10px;
+  margin-top: 10px;
+  border-top: 1px solid #f3f4f6;
+}

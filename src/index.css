@@ -1,0 +1,45 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif, system-ui;
+}
+
+/* Global layout container */
+.layout-container {
+  max-width: 1200px; /* or 1140px / 1280px */
+  margin: 0 auto; /* centers content */
+  padding: 0 1.5rem; /* left/right spacing */
+}
+
+/* ========================================================================== */
+/* ========================================================================== */
+
+.transition-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+}
+
+/* colors */
+.primary {
+  background: #0d6efd; /* bootstrap primary */
+  z-index: 30;
+}
+
+.light {
+  /* background: #0e0f0e; */
+  background: #8b8f8b;
+  z-index: 20;
+}
+
+.dark {
+  background: #100f0f;
+  z-index: 10;
+}

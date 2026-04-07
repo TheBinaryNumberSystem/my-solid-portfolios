@@ -1,0 +1,263 @@
+.navbar-custom {
+  position: relative;
+  width: 100%;
+  height: 11vh;
+  padding: 1rem 6.5rem;
+  padding-left: 7.5rem;
+  background-color: #f3f3f3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+/* Left nav links */
+.nav-links {
+  display: flex;
+  gap: 2.3rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #000;
+  transition: width 0.7s ease;
+}
+
+/* .nav-links a:hover::after {
+  width: 100%;
+} */
+
+/* Desktop hover */
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Mobile tap */
+.nav-links a:active::after {
+  width: 100%;
+  transition: width 0.1s ease;
+}
+
+/* Center logo */
+.logo-wrapper {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Right social icons */
+.social-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.social-links a {
+  position: relative;
+  color: #000;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+/* Icon size */
+.social-links a svg {
+  font-size: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Smaller background */
+.social-links a::before {
+  content: "";
+  position: absolute;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background-color: #000;
+
+  opacity: 0;
+  transform: scale(0.8);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Hover state */
+.social-links a:hover {
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.social-links a:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.menu-btn {
+  display: none;
+}
+
+.desktop-only {
+  display: flex;
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar-custom {
+    justify-content: flex-start;
+  }
+
+  .menu-btn {
+    display: block;
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.8rem;
+    z-index: 2000;
+  }
+
+  .menu-btn .icon {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    transform: scale(0.8) rotate(-90deg);
+    transition:
+      opacity 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .menu-btn .menu-icon {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+
+  .menu-btn.open .menu-icon {
+    opacity: 0;
+    transform: scale(0.8) rotate(90deg);
+  }
+
+  .menu-btn.open .close-icon {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+
+  .menu-wrapper {
+    position: fixed;
+    left: 50%;
+    top: 40%;
+    transform: translate(-50%, -40%) scale(0.95);
+    width: 80%;
+    padding: 2.5rem;
+    background: #d0d0d0;
+    border-radius: 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      opacity 1s ease,
+      transform 1s ease;
+    z-index: 999;
+  }
+
+  .menu-wrapper.open {
+    opacity: 1;
+    transform: translate(-50%, -20%) scale(1);
+    pointer-events: auto;
+  }
+
+  .menu-wrapper {
+    top: 50%;
+    transform: translate(-50%, -50%) scale(1);
+
+    min-height: 55vh;
+    justify-content: center;
+  }
+
+  .menu-wrapper.open {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  .menu-backdrop {
+    position: fixed;
+    top: 11vh;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 998;
+  }
+
+  /* nav links → COLUMN */
+  .nav-links {
+    flex-direction: column;
+    gap: 2rem;
+  }
+ 
+
+  .nav-links a {
+    font-size: 1.6rem;
+  }
+
+  /* social icons → ROW */
+  .social-links {
+    flex-direction: row;
+    gap: 2rem;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+  }
+
+  .social-links svg {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}

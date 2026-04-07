@@ -1,0 +1,126 @@
+:root {
+  --timeline-x: 18px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: var(--timeline-x);
+  top: 10px;
+  width: 4px;
+  height: var(--timeline-line-height);
+  border-radius: 2px;
+}
+
+.timeline-progress {
+  position: absolute;
+  left: var(--timeline-x);
+  top: 10px;
+  width: 4px;
+  height: 0;
+  background: #f52fc3;
+  border-radius: 2px;
+  transition: height 0.6s ease-out;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: calc(var(--timeline-x) - 8px);
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background: #f52fc3;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 2px #f52fc3;
+}
+
+/* MOBILE STYLES */
+@media (max-width: 768px) {
+  .mobile {
+    transform: none !important;
+  }
+
+  .timeline {
+    width: 100%;
+    margin-left: 0 !important;
+    padding-left: 0;
+  }
+
+  .mob-timeline-content {
+    display: flex;
+    flex-direction: column !important;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .mob-Org-Title {
+    font-size: 0.82rem;
+    display: flex;
+    flex-direction: row !important;
+  }
+
+  .mob-timeline-content h4 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0 !important;
+    white-space: nowrap;
+  }
+
+  .mob-timeline-content p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0 !important;
+    white-space: normal; /* allow wrapping so right side is not cut off */
+  }
+
+  .mob-dot {
+    display: none !important;
+  }
+
+  /* TURN OFF DESKTOP POSITIONING COMPLETELY */
+  .mobile-timeline,
+  .mobile-timeline * {
+    position: static !important;
+    transform: none !important;
+  }
+
+  /* Center everything naturally */
+  .mobile-timeline {
+    padding-left: 0;
+    margin: 0 auto;
+  }
+
+  /* Vertical line */
+  .mobile-timeline::before {
+    content: "";
+    display: block;
+    width: 4px;
+    height: 100%;
+    background: #f52fc3;
+    margin: 0 auto;
+  }
+
+  /* Each item */
+  .mobile-timeline .timeline-item {
+    text-align: center;
+    margin: 2.5rem 0;
+  }
+
+  /* Dot */
+  .mobile-timeline .timeline-dot {
+    width: 20px;
+    height: 20px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: #f52fc3;
+    box-shadow: 0 0 0 2px #f52fc3;
+  }
+
+  /* Content BELOW dot */
+  .mobile-timeline .timeline-content {
+    padding-left: 0;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}

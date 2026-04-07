@@ -1,0 +1,73 @@
+.custom-gap {
+  --bs-gutter-x: 4rem; /* increase horizontal gap */
+}
+
+.text-style {
+  color: rgb(68, 68, 68) !important;
+}
+
+/* .visit-btn {
+  display: inline-flex; 
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  background: #212529;
+  color: #fff;
+  border: 2px solid #212529;
+  border-radius: 10px;
+  transition: color 0.3s ease;
+} */
+
+.visit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  background: #212529;
+  color: #fff;
+  border: 2px solid #212529;
+  border-radius: 10px;
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.visit-btn:hover {
+  color: #212529;
+  border-color: #212529; /* 👈 force it to stay black */
+}
+
+.visit-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 0;
+  background: #fff;
+  z-index: -1;
+  transition: width 0.4s ease-in-out;
+}
+
+.visit-btn:hover::after {
+  width: 100%;
+}
+
+.hire-wrapper {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 999; /* keep above everything */
+}
+
+@media (max-width: 991.98px) {
+  .text-mobile-start {
+    text-align: left !important;
+  }
+  .mobile-min-vh-auto {
+    min-height: auto !important;
+    padding-bottom: 2rem !important; /* little margin to bottom on mobile */
+  }
+}
