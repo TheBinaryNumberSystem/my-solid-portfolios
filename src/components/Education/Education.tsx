@@ -1,7 +1,5 @@
 import { onMount, onCleanup } from "solid-js";
 import "./Education.css";
-import { CgOrganisation, CgWorkAlt } from "solid-icons/cg";
-import { OcOrganization2, OcOrganization3 } from "solid-icons/oc";
 import { ImLocation } from "solid-icons/im";
 import { VsCalendar } from "solid-icons/vs";
 import { BiSolidInstitution } from "solid-icons/bi";

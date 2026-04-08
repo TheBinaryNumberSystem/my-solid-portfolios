@@ -36,8 +36,12 @@ const Skills = () => {
 
   onMount(() => {
     const canvas = canvasRef;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
+    // const ctx = canvas.getContext("2d");
+    // if (!ctx) return;
+    const context = canvas.getContext("2d");
+    if (!context) return;
+
+    const ctx = context; // ✅ now TS treats it as non-null everywhere
 
     const cx = canvas.width / 2;
     const cy = canvas.height / 2;
