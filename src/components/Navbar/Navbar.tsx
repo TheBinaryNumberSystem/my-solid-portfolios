@@ -12,10 +12,10 @@ import { AiOutlineMenu, AiOutlineClose } from "solid-icons/ai";
 import { createEffect } from "solid-js";
 import { A, useLocation, useNavigate } from "@solidjs/router";
 import Transition from "../Transition/Transition";
+import { isTransitioning, setIsTransitioning } from "../../transitionState";
 
 const Navbar: Component = () => {
   const [open, setOpen] = createSignal(false);
-  const [isTransitioning, setIsTransitioning] = createSignal(false);
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -27,23 +27,46 @@ const Navbar: Component = () => {
 
   const closeMenu = () => setOpen(false);
 
+  // const handleNavigate = (e: MouseEvent, path: string) => {
+  //   e.preventDefault();
+  //   if (location.pathname === path) {
+  //     closeMenu();
+  //     return;
+  //   }
+
+  //   closeMenu();
+  //   setIsTransitioning(true);
+
+  //   setTimeout(() => {
+  //     navigate(path);
+  //     // Wait for remaining transition to finish
+  //     setTimeout(() => {
+  //       setIsTransitioning(false);
+  //     }, 1000);
+  //   }, 800);
+  // };
+
   const handleNavigate = (e: MouseEvent, path: string) => {
     e.preventDefault();
+
     if (location.pathname === path) {
       closeMenu();
       return;
     }
 
     closeMenu();
-    setIsTransitioning(true);
 
+    setIsTransitioning(true); // ✅ trigger overlay transition
+
+    // Delay navigation to let the overlay transition sweep across the screen first
     setTimeout(() => {
-      navigate(path);
-      // Wait for remaining transition to finish
+      navigate(path); // ✅ navigate to different page
+
+      // Keep overlay active until it finishes its transition/reveal
       setTimeout(() => {
         setIsTransitioning(false);
       }, 1000);
-    }, 800);
+    }, 600);
   };
 
   createEffect(() => {
@@ -137,22 +160,22 @@ const Navbar: Component = () => {
       {/* RIGHT: Desktop social icons */}
       <ul class="social-links desktop-only">
         <li>
-          <a href="https://github.com/TheBinaryNumberSystem">
+          <a href="https://github.com/TheBinaryNumberSystem" target="_blank" rel="noopener noreferrer">
             <AiFillGithub />
           </a>
         </li>
         <li>
-          <a href="https://www.linkedin.com/in/goswami-abhishek">
+          <a href="https://www.linkedin.com/in/goswami-abhishek" target="_blank" rel="noopener noreferrer">
             <AiFillLinkedin />
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="#" target="_blank" rel="noopener noreferrer">
             <AiFillTwitterCircle />
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="#" target="_blank" rel="noopener noreferrer">
             <AiFillInstagram />
           </a>
         </li>

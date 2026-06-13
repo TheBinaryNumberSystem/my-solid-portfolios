@@ -9,7 +9,12 @@ const FeaturedBlogs = (props: {
   return (
     <div class="blog-card h-100">
       <div class="blog-card__img-wrapper">
-        <img src={props.coverImage} alt={props.title} class="img-fluid" />
+        <img
+          src={props.coverImage}
+          alt={props.title}
+          class="img-fluid"
+          loading="lazy"
+        />
       </div>
       <div class="blog-card__body d-flex flex-column">
         <h5 class="blog-card__title hover:underline">{props.title}</h5>

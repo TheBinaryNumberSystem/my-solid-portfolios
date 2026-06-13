@@ -3,6 +3,11 @@ import "./Footar.css";
 import { FaRegularHeart } from "solid-icons/fa";
 
 const Footar: Component = () => {
+  const subject = encodeURIComponent("Contact from Portfolio");
+  const body = encodeURIComponent(
+    "Hi Abhishek,\n\nI visited your portfolio and would like to connect.\n"
+  );
+
   return (
     <footer class="background text-dark padding-y-4 fw-medium footer-border-top">
       <div class="container">
@@ -10,7 +15,7 @@ const Footar: Component = () => {
           <li>{new Date().getFullYear()} © All rights reserved.</li>
 
           <li>
-            Built with <FaRegularHeart style={{ color: "#fb8181" }} /> by{" "}
+            Built without <FaRegularHeart style={{ color: "#fb8181" }} /> by{" "}
             <a
               href="https://www.instagram.com/the_binary_number_system?igsh=NjVvcjZuNHJkejI3"
               target="_blank"
@@ -21,11 +26,9 @@ const Footar: Component = () => {
             </a>
           </li>
 
-          {/* <li class="cursor-pointer text-decoration-underline">Contact Me</li> */}
           <li>
-            <a
-              href="mailto:myselfabhi27@gmail.com?subject=Contact%20from%20Portfolio&body=Hi%20Abhishek,%0D%0A%0D%0AI%20visited%20your%20portfolio%20and%20would%20like%20to%20connect.%0D%0A"
-              class="cursor-pointer text-decoration-underline text-dark"
+            <a href={`mailto:myselfabhi27@gmail.com?subject=${subject}&body=${body}`}
+              class="text-dark text-decoration-underline cursor-pointer"
             >
               Contact Me
             </a>

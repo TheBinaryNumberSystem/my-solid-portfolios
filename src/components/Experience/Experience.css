@@ -39,6 +39,7 @@
 @media (max-width: 768px) {
   .mobile {
     transform: none !important;
+    margin-left: -3.5rem !important;
   }
 
   .timeline {
@@ -84,7 +85,8 @@
     display: flex;
     align-items: center;
     margin-bottom: 0 !important;
-    white-space: normal; /* allow wrapping so right side is not cut off */
+    white-space: normal;
+    /* allow wrapping so right side is not cut off */
   }
 
   .mob-dot {

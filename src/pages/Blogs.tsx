@@ -129,6 +129,6 @@ export default function Blogs() {
           </For>
         </div>
       </div>
-    </PageTransition>
+    </PageTransition >
   );
 }

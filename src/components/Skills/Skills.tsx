@@ -17,6 +17,7 @@ const Skills = () => {
     { name: "JavaScript", ring: 2, angle: 330 },
     { name: "React.js", ring: 2, angle: 270 },
     { name: "TypeScript", ring: 2, angle: 155 },
+    { name: "MongoDB", ring: 2, angle: 395 },
 
     { name: "Node.js", ring: 3, angle: 10 },
     { name: "Express.js", ring: 3, angle: 90 },
@@ -26,12 +27,14 @@ const Skills = () => {
     { name: "Tailwind CSS", ring: 4, angle: 30 },
     { name: "Bootstrap", ring: 4, angle: 240 },
     { name: "CSS", ring: 4, angle: 300 },
+    { name: "HTML", ring: 4, angle: 340 },
+    { name: "C/C++", ring: 4, angle: 190 },
 
-    { name: "MongoDB", ring: 5, angle: 220 },
-    { name: "C/C++", ring: 5, angle: 320 },
+    { name: "API Testing", ring: 5, angle: 220 },
+    { name: "Playwright", ring: 5, angle: 320 },
     { name: "Automation Testing", ring: 5, angle: 70 },
     { name: "Manual Testing", ring: 5, angle: 280 },
-    { name: "HTML", ring: 5, angle: 110 },
+    { name: "Robot Framework", ring: 5, angle: 110 },
   ];
 
   onMount(() => {
@@ -119,13 +122,13 @@ const Skills = () => {
         const isMobile = window.innerWidth <= 768;
 
         // FONT
-        ctx.font = `${isMobile ? "bold 16px" : "600 14px"} Inter, system-ui, sans-serif`;
+        ctx.font = `${isMobile ? "bold 25px" : "600 14px"} Inter, system-ui, sans-serif`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
 
         // CENTER SKILL (Tech Skills)
         if (skill.name === "Tech Skills") {
-          const radius = isMobile ? 45 : 35;
+          const radius = isMobile ? 55 : 35;
 
           ctx.fillStyle = "#111827";
           ctx.beginPath();

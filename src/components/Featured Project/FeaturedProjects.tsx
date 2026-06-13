@@ -15,7 +15,12 @@ const FeaturedProjectCard: Component = () => {
 
         <div class="row g-4 align-items-stretch">
           <div class="col-md-6 position-relative" style={{ "z-index": "1" }}>
-            <img src={projectImg} alt="Project" class="img-fluid rounded-4" />
+            <img
+              src={projectImg}
+              alt="Project"
+              class="img-fluid rounded-4"
+              loading="lazy"
+            />
           </div>
 
           <div class="col-md-6 d-flex flex-column">

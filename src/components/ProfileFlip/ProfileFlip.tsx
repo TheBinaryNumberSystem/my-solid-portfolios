@@ -22,12 +22,22 @@ const ProfileFlip = (props: ProfileFlipProps) => {
       <div class="flip-inner" classList={{ flipped: flipped() }}>
         {/* Front */}
         <div class="flip-face flip-front">
-          <img src={props.frontImg} alt="profile" class="profile-img" />
+          <img
+            src={props.frontImg}
+            alt="profile"
+            class="profile-img"
+            loading="lazy"
+          />
         </div>
 
         {/* Back */}
         <div class="flip-face flip-back">
-          <img src={props.backImg} alt="profile back" class="profile-img" />
+          <img
+            src={props.backImg}
+            alt="profile back"
+            class="profile-img"
+            loading="lazy"
+          />
         </div>
       </div>
     </div>

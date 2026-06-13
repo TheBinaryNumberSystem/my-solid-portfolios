@@ -77,7 +77,7 @@
     transform: translateX(-10rem);
     justify-content: center;
     align-items: center;
-    margin-left: 8rem !important;
+    margin-left: 6.5rem !important;
   }
 
   .mob-edu-institute {
@@ -108,6 +108,7 @@
   .mob-edu-course .full-text {
     display: none;
   }
+
   .mob-edu-course .short-text {
     display: inline;
   }

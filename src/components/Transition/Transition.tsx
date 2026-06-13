@@ -7,7 +7,8 @@ const Transition = () => {
         class="transition-layer dark"
         initial={{ x: "100%", width: "100%" }}
         animate={{ x: "0%", width: "0%" }}
-        transition={{ duration: 1.5, easing: "ease-in-out" }}
+        transition={{ duration: 0.5, easing: "ease-in-out" }}
+        // transition={{ duration: 1.5, easing: "ease-in-out" }}
       />
 
       <Motion.div

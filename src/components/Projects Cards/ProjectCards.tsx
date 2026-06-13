@@ -27,6 +27,7 @@ const ProjectCards: Component<ProjectCardsProps> = (props) => {
           height: "180px",
           "object-fit": "cover",
         }}
+        loading="lazy"
       />
 
       {/* Card Body */}

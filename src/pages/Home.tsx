@@ -18,11 +18,13 @@ export default function Home() {
                 src={aiprofile}
                 alt="Abhishek Goswami"
                 class="img-fluid d-none d-lg-block"
+                loading="eager"
               />
               <img
                 src={aiprofile}
                 alt="Abhishek Goswami"
                 class="img-fluid d-lg-none"
+                loading="lazy"
               />
             </div>
 

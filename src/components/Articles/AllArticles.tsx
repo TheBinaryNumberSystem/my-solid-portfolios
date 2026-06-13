@@ -32,7 +32,7 @@ const AllArticles = (props: ArticleProps) => {
           "pointer-events": "none",
         }}
       >
-        <img src={props.hoverImage} alt={props.title} />
+        <img src={props.hoverImage} alt={props.title} loading="lazy" />
       </div>
 
       <div class="row-content">
