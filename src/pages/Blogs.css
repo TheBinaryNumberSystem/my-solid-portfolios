@@ -58,7 +58,7 @@ html.dark .article-slot:nth-child(6n + 6) {
 
 @media (max-width: 768px) {
   .blogs-page .mobile-single-line-header {
-    margin-bottom: 0.75rem !important;
+    margin-bottom: 1.45rem !important;
   }
 
   .blogs-page .mobile-single-line-header p {
