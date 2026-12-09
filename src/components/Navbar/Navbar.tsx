@@ -187,12 +187,12 @@ const Navbar: Component = () => {
           </a>
         </li>
         <li>
-          <a href="#" target="_blank" rel="noopener noreferrer">
+          <a href="https://x.com/Abhishe69560737" target="_blank" rel="noopener noreferrer">
             <AiFillTwitterCircle />
           </a>
         </li>
         <li>
-          <a href="#" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/the_binary_number_system?lqvp=NjVvcjZuNHJkejI3" target="_blank" rel="noopener noreferrer">
             <AiFillInstagram />
           </a>
         </li>
@@ -265,20 +265,24 @@ const Navbar: Component = () => {
 
             <ul class="social-links">
               <li>
-                <a href="https://github.com/TheBinaryNumberSystem">
+                <a href="https://github.com/TheBinaryNumberSystem" target="_blank" rel="noopener noreferrer">
                   <AiFillGithub />
                 </a>
               </li>
               <li>
-                <a href="https://www.linkedin.com/in/goswami-abhishek">
+                <a href="https://www.linkedin.com/in/goswami-abhishek" target="_blank" rel="noopener noreferrer">
                   <AiFillLinkedin />
                 </a>
               </li>
               <li>
-                <AiFillTwitterCircle />
+                <a href="https://x.com/Abhishe69560737" target="_blank" rel="noopener noreferrer">
+                  <AiFillTwitterCircle />
+                </a>
               </li>
               <li>
-                <AiFillInstagram />
+                <a href="https://www.instagram.com/the_binary_number_system?lqvp=NjVvcjZuNHJkejI3" target="_blank" rel="noopener noreferrer">
+                  <AiFillInstagram />
+                </a>
               </li>
             </ul>
           </div>
