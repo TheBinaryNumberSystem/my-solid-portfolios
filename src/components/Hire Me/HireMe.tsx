@@ -1,7 +1,7 @@
 import "./HireMe.css";
 
 export default function HireMeButton() {
-  const subject = encodeURIComponent("Hiring Inquiry - Portfolio");
+  const subject = encodeURIComponent("Reaching out from your Portfolio - Abhishek");
   const body = encodeURIComponent(
     "Hi Abhishek,\n\nI just came across your portfolio, and I liked your work! I would love to connect with you regarding a potential opportunity.\n\nLooking forward to hearing from you.\n\n\nRegards,\n",
   );
