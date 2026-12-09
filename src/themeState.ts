@@ -3,12 +3,12 @@ import { createSignal } from "solid-js";
 export type ThemeMode = "light" | "dark";
 
 const getInitialTheme = (): ThemeMode => {
-  if (typeof window === "undefined") return "dark";
+  if (typeof window === "undefined") return "light";
   const saved = window.localStorage.getItem("theme");
   if (saved === "light" || saved === "dark") {
     return saved;
   }
-  return "dark";
+  return "light";
 };
 
 const applyThemeToDom = (mode: ThemeMode) => {
