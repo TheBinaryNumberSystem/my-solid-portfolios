@@ -63,7 +63,7 @@ export default function Blogs() {
     <PageTransition>
       <div class="page-layout">
         {/* Header */}
-        <header class="mb-5 text-center">
+        <header class="mb-5 text-center mobile-single-line-header">
           <h1 class="fw-bold display-5 mb-3">Words Can Change The World!</h1>
           <p class="text-muted fs-5">
             Expression is the key to unlock the world of thoughts.
