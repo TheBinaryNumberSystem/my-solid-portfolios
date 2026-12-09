@@ -3,7 +3,7 @@ import "./HireMe.css";
 export default function HireMeButton() {
   const subject = encodeURIComponent("Hiring Inquiry - Portfolio");
   const body = encodeURIComponent(
-    "Hi Abhishek,\n\nI just came across your portfolio, and I liked your work! I would love to connect with you regarding a potential opportunity or collaboration.\n\nLooking forward to hearing from you.\n\nRegards,\n",
+    "Hi Abhishek,\n\nI just came across your portfolio, and I liked your work! I would love to connect with you regarding a potential opportunity.\n\nLooking forward to hearing from you.\n\n\n\nRegards,\n",
   );
   const mailtoHref = `mailto:myselfabhi27@gmail.com?subject=${subject}&body=${body}`;
 
