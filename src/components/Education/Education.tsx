@@ -92,7 +92,7 @@ const Education = () => {
                       Diploma in Electronics & Telecommunication Engineering
                     </span>
                     <span class="short-text">
-                      Diploma in Electronics & Telecommunication Engg.
+                      Diploma in Electronics & Telecom. Engg.
                     </span>
                   </span>
 
