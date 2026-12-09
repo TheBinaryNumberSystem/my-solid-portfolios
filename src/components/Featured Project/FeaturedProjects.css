@@ -288,4 +288,19 @@ html.dark .featured-github-btn:hover {
   .featured-project-title {
     font-size: 1.45rem;
   }
+
+  .featured-actions {
+    flex-wrap: nowrap !important;
+    gap: 0.65rem !important;
+    width: 100%;
+  }
+
+  .featured-visit-btn,
+  .featured-github-btn {
+    flex: 1 1 0;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 0.6rem 0.75rem;
+    font-size: 0.875rem;
+  }
 }

@@ -71,7 +71,7 @@ const FeaturedProjectCard: Component = () => {
               </For>
             </div>
 
-            <div class="d-flex flex-wrap align-items-center gap-3 pt-2">
+            <div class="d-flex flex-wrap align-items-center gap-3 pt-2 featured-actions">
               <a
                 href="https://github.com/TheBinaryNumberSystem/dEstate---A-MERN-Full-Stack-Real-Estate-Application"
                 target="_blank"
