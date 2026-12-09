@@ -1,5 +1,6 @@
 import type { Component } from "solid-js";
 import "./ProjectCards.css";
+import { LinkArrow } from "../Icons/icons";
 
 type ProjectCardsProps = {
   image: string;
@@ -58,9 +59,10 @@ const ProjectCards: Component<ProjectCardsProps> = (props) => {
             href={props.visitLink}
             target="_blank"
             rel="noopener noreferrer"
-            class="visit-btn px-4 py-2 fw-semibold flex-grow-1 text-center text-decoration-none"
+            class="visit-btn gap-2 px-4 py-2 fw-semibold flex-grow-1 text-center text-decoration-none"
           >
-            Visit
+            <span>Visit</span>
+            <LinkArrow width="18" height="18" aria-hidden="true" />
           </a>
 
           <a
