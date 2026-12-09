@@ -81,58 +81,83 @@ html.dark .timeline-dot {
 }
 
 @media (max-width: 768px) {
-  .mob-edu {
-    display: flex;
-    flex-direction: column;
-    transform: translateX(-10rem);
-    justify-content: center;
-    align-items: center;
-    margin-left: 6.5rem !important;
+  .education-section {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
-  .mob-edu-institute {
+  .education-section .mob-edu {
+    display: flex;
+    flex-direction: column;
+    transform: none !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    margin-left: -0.75rem !important;
+    margin-right: -0.75rem !important;
+  }
+
+  .education-section .mob-edu > * {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    width: 100%;
+  }
+
+  .education-section .timeline {
+    width: 100%;
     margin-left: 0 !important;
-    padding-left: 44px !important;
+    padding-left: 0 !important;
+  }
+
+  .education-section .timeline::before,
+  .education-section .timeline-progress {
+    left: 10px !important;
+  }
+
+  .education-section .timeline-dot {
+    left: 2px !important;
+  }
+
+  .education-section .mob-timeline-item {
+    display: flex;
+    gap: 0;
+    font-size: 0.78rem;
+    white-space: normal;
+  }
+
+  .education-section .mob-edu-institute {
+    margin-left: 0 !important;
+    padding-left: 32px !important;
     min-width: 0;
+    width: 100%;
     max-width: 100%;
   }
 
-  .mob-timeline-item {
-    display: flex;
-    /* gap: 1rem; */
-    font-size: 0.7rem;
-    white-space: normal;
-  }
-
-  .mob-edu-course {
-    white-space: normal;
-  }
-
-  .mob-edu-title {
-    font-size: 0.92rem;
+  .education-section .mob-edu-title {
+    font-size: 0.84rem;
     display: flex;
     align-items: flex-start;
     line-height: 1.35;
   }
 
-  .mob-edu-title svg {
+  .education-section .mob-edu-title svg {
     flex-shrink: 0;
-    margin-top: 0.15rem;
+    margin-top: 0.12rem;
   }
 
-  .mob-edu-course {
-    font-size: 0.65rem;
+  .education-section .mob-edu-course {
+    font-size: 0.78rem;
+    white-space: normal;
   }
 
-  .mob-edu-course .full-text {
+  .education-section .mob-edu-course svg {
+    flex-shrink: 0;
+  }
+
+  .education-section .mob-edu-course .full-text {
     display: none;
   }
 
-  .mob-edu-course .short-text {
+  .education-section .mob-edu-course .short-text {
     display: inline;
   }
-
-  /* .mob-timeline-content {
-    margin-left: -1rem !important;
-  } */
 }
