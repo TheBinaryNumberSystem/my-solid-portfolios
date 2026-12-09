@@ -40,11 +40,11 @@ export default function Home() {
                 </span>
                 <span class="home-role-pill" role="listitem">
                   <span class="home-role-dot" aria-hidden="true"></span>
-                  Full-Stack Development
+                  Quality Engineering
                 </span>
                 <span class="home-role-pill" role="listitem">
                   <span class="home-role-dot" aria-hidden="true"></span>
-                  Quality Engineering
+                  Full-Stack Development
                 </span>
               </div>
 
