@@ -147,6 +147,21 @@ const Navbar: Component = () => {
         <Logo />
       </div>
 
+      {/* Mobile-only theme toggle at top-right of header */}
+      <button
+        type="button"
+        class="theme-toggle-btn mobile-theme-btn"
+        onClick={toggleTheme}
+        aria-label={
+          theme() === "dark" ? "Switch to light mode" : "Switch to dark mode"
+        }
+        title={
+          theme() === "dark" ? "Switch to light mode" : "Switch to dark mode"
+        }
+      >
+        {theme() === "dark" ? <SunIcon /> : <MoonIcon />}
+      </button>
+
       {/* RIGHT: Desktop social icons */}
       <ul class="social-links desktop-only">
         <li>
@@ -252,20 +267,6 @@ const Navbar: Component = () => {
               </li>
               <li>
                 <AiFillInstagram />
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="theme-toggle-btn"
-                  onClick={toggleTheme}
-                  aria-label={
-                    theme() === "dark"
-                      ? "Switch to light mode"
-                      : "Switch to dark mode"
-                  }
-                >
-                  {theme() === "dark" ? <SunIcon /> : <MoonIcon />}
-                </button>
               </li>
             </ul>
           </div>

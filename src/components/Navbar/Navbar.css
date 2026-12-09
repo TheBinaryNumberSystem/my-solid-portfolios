@@ -183,7 +183,8 @@ html.dark .menu-wrapper .social-links {
   transform: scale(1);
 }
 
-.menu-btn {
+.menu-btn,
+.mobile-theme-btn {
   display: none;
 }
 
@@ -214,6 +215,19 @@ html.dark .menu-wrapper .social-links {
     cursor: pointer;
     font-size: 1.8rem;
     z-index: 2000;
+  }
+
+  .mobile-theme-btn {
+    display: flex;
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2000;
+  }
+
+  .mobile-theme-btn:hover {
+    transform: translateY(-50%) scale(1.1);
   }
 
   .menu-btn .icon {
