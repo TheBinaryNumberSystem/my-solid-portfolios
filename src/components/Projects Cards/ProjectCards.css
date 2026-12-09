@@ -54,15 +54,12 @@
   position: relative;
   height: 410px;
   background-color: #d0d0d0;
-  box-shadow: 0 12px 24px rgba(255, 238, 238, 0.08);
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+  transition: transform 0.25s ease;
 }
 
 .project-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 18px 36px rgba(252, 239, 239, 0.12);
 }
 
 /* ///////////////////////////////////////////////////////// */
@@ -101,4 +98,11 @@
 
 .visit-btn:hover::after {
   width: 100%;
+}
+
+html.dark .project-card {
+  background-color: #2b2d36;
+  color: #f5f5f5;
+  border: 1px solid #3f3f46 !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
 }

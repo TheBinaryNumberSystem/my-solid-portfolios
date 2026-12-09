@@ -7,39 +7,38 @@ import "./Home.css";
 
 export default function Home() {
   return (
-    <div class="container-fluid min-vh-100 mobile-min-vh-auto d-flex align-items-start align-items-lg-center pt-4 pt-lg-0 position-relative">
-      {/* // <div class="container-fluid min-vh-100 d-flex align-items-start position-relative mt-4"> */}
-      <div class="container">
+    <div class="container-fluid home-wrapper mobile-min-vh-auto d-flex align-items-start align-items-lg-center px-0 pt-4 pt-lg-0 position-relative">
+      <div class="home-layout">
         <PageTransition>
-          <div class="row align-items-center custom-gap">
+          <div class="home-row">
             {/* Image Section */}
-            <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+            <div class="home-img-col">
               <img
                 src={aiprofile}
                 alt="Abhishek Goswami"
-                class="img-fluid d-none d-lg-block"
+                class="w-100 h-auto d-none d-lg-block"
                 loading="eager"
               />
               <img
                 src={aiprofile}
                 alt="Abhishek Goswami"
-                class="img-fluid d-lg-none"
+                class="w-100 h-auto d-lg-none"
                 loading="lazy"
               />
             </div>
 
             {/* Text Section */}
-            <div class="col-lg-6 col-12 text-lg-start text-center text-mobile-start">
-              {/* <h1 class="fs-2 display-5 mb-3"> */}
-              <h1 class="fw-bold display-4 mb-3 text-mobile-start">
-                Turning Vision Into Reality With Code <br /> And Quality.
+            <div class="home-text-col text-lg-start text-center">
+              <h1 class="home-title mb-0">
+                Building Ideas Into Reliable Software.
               </h1>
 
-              <p class="mb-4 text-muted text-justify text-style text-mobile-start">
-                As a skilled full-stack developer, I am dedicated to turning
-                ideas into innovative web applications. Explore my latest
-                projects and articles, showcasing my expertise in React.js and
-                web development.
+              <p class="home-tagline">
+                <span>Software Engineering</span>
+                <span class="home-tagline-dot" aria-hidden="true">·</span>
+                <span>Full-Stack Development</span>
+                <span class="home-tagline-dot" aria-hidden="true">·</span>
+                <span>Quality Engineering</span>
               </p>
 
               {/* Resume Button */}
@@ -47,19 +46,19 @@ export default function Home() {
                 <a
                   href="https://drive.google.com/drive/folders/1gENxFpFKjLsxUEw0GezFgwEsqHDLBy1P?usp=sharing"
                   target="_blank"
-                  class="btn visit-btn px-4 py-2 fw-semibold d-flex align-items-center justify-content-center"
+                  class="btn visit-btn home-resume-btn fw-semibold d-flex align-items-center justify-content-center"
                 >
                   résumé <LinkArrow class="ms-1" />
                 </a>
               </div>
             </div>
+
+            {/* Light Bulb */}
+            <div class="home-bulb d-none d-md-block">
+              <img src={bulb} alt="bulb" style="width: 6rem; height: auto;" />
+            </div>
           </div>
         </PageTransition>
-      </div>
-
-      {/* Light Bulb */}
-      <div class="position-absolute bottom-0 end-0 p-4 d-none d-md-block">
-        <img src={bulb} alt="bulb" style="width: 90px;" />
       </div>
 
       {/* Hire Me Button */}

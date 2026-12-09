@@ -5,10 +5,19 @@
 
 .background {
   background-color: #f3f3f3;
+  transition: background-color 0.25s ease;
 }
 
 .footer-border-top {
   border-top: 2px solid #484848;
+}
+
+html.dark .background {
+  background-color: #0f1014;
+}
+
+html.dark .footer-border-top {
+  border-top-color: #2b2d36;
 }
 
 .cursor-pointer {

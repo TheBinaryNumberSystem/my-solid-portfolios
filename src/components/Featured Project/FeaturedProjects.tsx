@@ -1,62 +1,94 @@
-import type { Component } from "solid-js";
+import { For, type Component } from "solid-js";
 import "./FeaturedProjects.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import projectImg from "../../assets/DSC_3428.JPG";
+import projectImg from "../../assets/DSC_3428.jpg";
+
+const features = [
+  "Built using MERN stack with secure user authentication",
+  "Dynamic routing and smooth page transitions",
+  "Full CRUD operations for property listings",
+  "Clean, responsive UI with property search and filtering",
+  "Optimized for seamless end-to-end user experience",
+];
+
+const techStack = [
+  "MongoDB",
+  "Express",
+  "React",
+  "Node.js",
+  "Tailwind CSS",
+  "Redux",
+];
 
 const FeaturedProjectCard: Component = () => {
   return (
-    <div class="container p-4 my-5">
-      <div
-        // class="card shadow-all p-4 position-relative overflow-hidden feature-project-card"
-        class="card p-4 position-relative overflow-hidden feature-project-card"
-        style={{ "border-radius": "20px", border: "2px solid #e957b3ff" }}
-      >
-        <span class="featured-ribbon">Featured</span>
-
-        <div class="row g-4 align-items-stretch">
-          <div class="col-md-6 position-relative" style={{ "z-index": "1" }}>
-            <img
-              src={projectImg}
-              alt="Project"
-              class="img-fluid rounded-4"
-              loading="lazy"
-            />
+    <div class="w-100 my-4">
+      <div class="card position-relative feature-project-card">
+        <div class="row g-4 g-lg-5 align-items-center">
+          {/* Left: Browser Mockup Frame */}
+          <div class="col-lg-6">
+            <div class="browser-mockup">
+              <div class="browser-mockup-bar" aria-hidden="true">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+              </div>
+              <div class="browser-mockup-body">
+                <img
+                  src={projectImg}
+                  alt="dEstate MERN Real Estate Application"
+                  class="w-100 h-100 browser-mockup-img"
+                  loading="lazy"
+                />
+              </div>
+            </div>
           </div>
 
-          <div class="col-md-6 d-flex flex-column">
-            <h2 class="fw-bold mb-3">
-              dEstate: A MERN Full Stack Real Estate Application
-            </h2>
+          {/* Right: Project Details */}
+          <div class="col-lg-6 d-flex flex-column align-items-start">
+            <div class="featured-header">
+              <span class="featured-badge mb-2">Featured Project</span>
 
-            {/* <ul
-              class="text-muted mb-3 featured-project-list"
-              style={{ "margin-right": "2.5rem" }}
-            > */}
-            <ul
-              class="text-muted mb-3 featured-project-list d-flex flex-column justify-content-center"
-              style={{ flex: "1" }}
-            >
-              <li>Built using MERN stack with authentication.</li>
-              <li>Implemented dynamic routing for smooth navigation.</li>
-              <li>Added CRUD operations for property listings.</li>
-              <li>Designed a clean and responsive user interface.</li>
-              <li>Focused on seamless end-to-end user experience.</li>
-              <li>Focused on seamless end-to-end user experience.</li>
+              <h2 class="fw-bold mb-2 featured-project-title">
+                dEstate: A MERN Full Stack Real Estate Application
+              </h2>
+            </div>
+
+            <ul class="featured-project-list mb-3">
+              <For each={features}>
+                {(item) => (
+                  <li>
+                    <i class="bi bi-check-circle featured-check-icon" aria-hidden="true"></i>
+                    <span>{item}</span>
+                  </li>
+                )}
+              </For>
             </ul>
 
-            <div class="d-flex align-items-center gap-3 mt-auto pt-3">
+            <div class="featured-tech-stack mb-4">
+              <For each={techStack}>
+                {(tech) => <span class="featured-tech-pill">{tech}</span>}
+              </For>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-3 pt-2">
               <a
-                href="#"
-                class="btn btn-dark px-4 py-2 rounded-3 fw-semibold w-100 letter-spacing-3"
+                href="https://github.com/TheBinaryNumberSystem/dEstate---A-MERN-Full-Stack-Real-Estate-Application"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="featured-visit-btn"
               >
-                Visit Project
+                <span>Visit Project</span>
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
               </a>
               <a
-                href="#"
-                class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
-                style={{ width: "45px", height: "45px" }}
+                href="https://github.com/TheBinaryNumberSystem/dEstate---A-MERN-Full-Stack-Real-Estate-Application"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="featured-github-btn"
               >
-                <i class="bi bi-github" style={{ "font-size": "1.8rem" }}></i>
+                <i class="bi bi-github" aria-hidden="true"></i>
+                <span>GitHub</span>
               </a>
             </div>
           </div>

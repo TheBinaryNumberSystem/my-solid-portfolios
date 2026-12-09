@@ -35,6 +35,10 @@
   box-shadow: 0 0 0 2px #f52fc3;
 }
 
+html.dark .timeline-dot {
+  border-color: #212228;
+}
+
 /* MOBILE STYLES */
 @media (max-width: 768px) {
   .mobile {

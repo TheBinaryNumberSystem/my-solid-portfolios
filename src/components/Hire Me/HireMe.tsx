@@ -13,7 +13,7 @@ export default function HireMeButton() {
   // const text = "Web Developer • Quality Engineer • ";
   // const text = "Web Developer • Quality Engineer •";
   // const text = "Web Developer • Quality Engineer • Web Developer • Quality Engineer • ";
-  const text = "Web Developer • Quality Engineer • Web Developer • ";
+  const text = "Software Engineer • Web Developer • Quality Engineer • ";
 
   return (
     <div class="hire-container">
@@ -26,11 +26,11 @@ export default function HireMeButton() {
         <defs>
           <path
             id="circlePath"
-            d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0"
+            d="M 100,100 m -73,0 a 73,73 0 1,1 146,0 a 73,73 0 1,1 -146,0"
           />
         </defs>
 
-        <text class="circle-text-svg" textLength="470">
+        <text class="circle-text-svg" textLength="456">
           <textPath href="#circlePath" startOffset="0%">
             {text}
           </textPath>

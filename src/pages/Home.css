@@ -1,3 +1,126 @@
+.home-wrapper {
+  min-height: calc(100vh - 5rem);
+}
+
+.home-layout {
+  width: 100%;
+  padding: 0 8rem 6rem 8rem;
+}
+
+.home-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.home-bulb {
+  position: absolute;
+  right: -6rem;
+  bottom: 0;
+}
+
+.home-img-col {
+  width: 50%;
+}
+
+.home-text-col {
+  width: 50%;
+  padding-left: 2rem;
+}
+
+.home-title {
+  font-size: 4.25rem;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: #1b1b1b;
+}
+
+.home-tagline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.65rem;
+  margin: 1.25rem 0 1.75rem;
+  /* padding-left: 0.875rem; */
+  /* border-left: 3px solid #0d6efd; */
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.home-tagline-dot {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+@media (max-width: 1279.98px) {
+  .home-layout {
+    padding: 0 6rem 5rem 6rem;
+  }
+  .home-title {
+    font-size: 3.5rem;
+  }
+  .home-bulb {
+    right: -4rem;
+  }
+}
+
+@media (max-width: 1023.98px) {
+  .home-layout {
+    padding: 0 4rem 3.5rem 4rem;
+  }
+  .home-bulb {
+    right: -2.5rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .home-layout {
+    padding: 2rem 3rem 3rem 3rem;
+  }
+  .home-row {
+    flex-direction: column;
+  }
+  .home-img-col {
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+  .home-text-col {
+    width: 100%;
+    padding-left: 0;
+  }
+  .home-title {
+    font-size: 3.25rem;
+    text-align: center;
+  }
+  .home-tagline {
+    justify-content: center;
+    border-left: none;
+    padding-left: 0;
+    font-size: 1rem;
+    text-align: center;
+  }
+  .home-bulb {
+    right: -1.5rem;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .home-layout {
+    padding: 1.5rem 2rem 2rem 2rem;
+  }
+  .home-title {
+    font-size: 2.25rem;
+  }
+  .home-tagline {
+    font-size: 0.95rem;
+  }
+}
+
 .custom-gap {
   --bs-gutter-x: 4rem; /* increase horizontal gap */
 }
@@ -53,6 +176,51 @@
 
 .visit-btn:hover::after {
   width: 100%;
+}
+
+.home-resume-btn {
+  padding: 0.65rem 1.9rem;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  gap: 0.4rem;
+}
+
+.home-resume-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+html.dark .home-title {
+  color: #f5f5f5;
+}
+
+html.dark .home-tagline {
+  color: #d4d4d8;
+}
+
+html.dark .home-tagline-dot {
+  color: #58e6d9;
+}
+
+html.dark .home-img-col img {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+html.dark .visit-btn {
+  background: #f5f5f5;
+  color: #212228;
+  border-color: #f5f5f5;
+}
+
+html.dark .visit-btn::after {
+  background: #212228;
+}
+
+html.dark .visit-btn:hover {
+  color: #f5f5f5;
+  border-color: #f5f5f5;
 }
 
 .hire-wrapper {

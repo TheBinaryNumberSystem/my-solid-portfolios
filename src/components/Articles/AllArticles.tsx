@@ -52,8 +52,6 @@ const AllArticles = (props: ArticleProps) => {
 
         <p class="article-date">{props.writtenDate}</p>
       </div>
-
-      <div class="underline-bar" />
     </div>
   );
 };

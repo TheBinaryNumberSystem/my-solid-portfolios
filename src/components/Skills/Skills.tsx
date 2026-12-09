@@ -1,5 +1,6 @@
-import { onMount } from "solid-js";
+import { createEffect, onCleanup, onMount } from "solid-js";
 import "./Skills.css";
+import { theme } from "../../themeState";
 
 type Skill = {
   name: string;
@@ -76,18 +77,21 @@ const Skills = () => {
     /* 🔴 Easing function */
     const easeOutCubic = (t: number) => 1 - Math.pow(1 - t, 3);
 
-    /* 🔴 Animation loop */
-    function animate(timestamp: number) {
-      if (!startTime) startTime = timestamp;
-      const elapsed = timestamp - startTime;
-      const progress = Math.min(elapsed / duration, 1);
+    function drawFrame(progress: number) {
       const eased = easeOutCubic(progress);
+      const isDark = theme() === "dark";
+      const isMobile = window.innerWidth <= 768;
 
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       /* Draw rings (static) */
-      // ctx.strokeStyle = "#c0c0c0ff";
-      ctx.strokeStyle = window.innerWidth <= 768 ? "#757678ff" : "#c0c0c0ff";
+      ctx.strokeStyle = isDark
+        ? isMobile
+          ? "#71717a"
+          : "#52525b"
+        : isMobile
+          ? "#757678ff"
+          : "#c0c0c0ff";
       ctx.lineWidth = 1;
 
       for (let i = 1; i <= rings; i++) {
@@ -112,68 +116,73 @@ const Skills = () => {
 
         const x = cx + eased * (targetX - cx);
         const y = cy + eased * (targetY - cy);
-        //////////////////////////////////////////////////////////////////////////
-        // ctx.font = "600 14px Inter, system-ui, sans-serif";
-        // const padding = 14;
-        // const textWidth = ctx.measureText(skill.name).width;
-        // const w = textWidth + padding * 2;
-        // const h = 36;
-
-        const isMobile = window.innerWidth <= 768;
 
         // FONT
         ctx.font = `${isMobile ? "bold 25px" : "600 14px"} Inter, system-ui, sans-serif`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
 
+        const pillBg = isDark ? "#f5f5f5" : "#111827";
+        const pillText = isDark ? "#212228" : "#ffffff";
+
         // CENTER SKILL (Tech Skills)
         if (skill.name === "Tech Skills") {
           const radius = isMobile ? 55 : 35;
+          const xScale = 1.4;
 
-          ctx.fillStyle = "#111827";
+          ctx.fillStyle = pillBg;
           ctx.beginPath();
-          // ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-          // ctx.ellipse(cx, cy, radius * 1.4, radius, 0, 0, Math.PI * 2);
-          ctx.beginPath();
-
-          const xScale = isMobile ? 1.4 : 1.4; // 👈 tweak desktop here
-
           ctx.ellipse(cx, cy, radius * xScale, radius, 0, 0, Math.PI * 2);
-
           ctx.fill();
 
-          ctx.fillStyle = "#ffffff";
+          ctx.fillStyle = pillText;
           ctx.fillText(skill.name, cx, cy);
 
-          return; // skip rest
+          return;
         }
 
         // OTHER SKILLS
         const padding = isMobile ? 20 : 14;
         const textWidth = ctx.measureText(skill.name).width;
-
         const w = textWidth + padding * 2;
         const h = isMobile ? 40 : 36;
 
-        // ONLY show bg on desktop
         if (!isMobile) {
-          ctx.fillStyle = "#111827";
+          ctx.fillStyle = pillBg;
           ctx.beginPath();
           ctx.roundRect(x - w / 2, y - h / 2, w, h, h / 2);
           ctx.fill();
 
-          ctx.fillStyle = "#ffffff";
+          ctx.fillStyle = pillText;
         } else {
-          ctx.fillStyle = "#111827"; // text only on mobile
+          ctx.fillStyle = isDark ? "#f5f5f5" : "#111827";
         }
 
         ctx.fillText(skill.name, x, y);
       });
+    }
+
+    /* 🔴 Animation loop */
+    function animate(timestamp: number) {
+      if (!startTime) startTime = timestamp;
+      const elapsed = timestamp - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+
+      drawFrame(progress);
 
       if (progress < 1) {
         requestAnimationFrame(animate);
       }
     }
+
+    createEffect(() => {
+      theme();
+      if (animated) {
+        drawFrame(1);
+      }
+    });
+
+    onCleanup(() => observer.disconnect());
   });
 
   return (

@@ -9,6 +9,10 @@
   border: 3.5px solid #000;
 }
 
+html.dark .flip-container {
+  border-color: #f5f5f5;
+}
+
 /* ── Inner flip ── */
 .flip-inner {
   position: relative;

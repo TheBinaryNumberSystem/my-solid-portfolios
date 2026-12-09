@@ -10,7 +10,7 @@ const Achievements = () => {
 
   const animateCounters = () => {
     const duration = 2000;
-    const targets = { exp: 1, rank: 84, merit: 41 };
+    const targets = { exp: 2, rank: 84, merit: 41 };
     const steps = 60;
     const stepDuration = duration / steps;
 

@@ -1,5 +1,5 @@
 import type { Component } from "solid-js";
-import { createSignal, onCleanup, Show } from "solid-js";
+import { createSignal, onCleanup } from "solid-js";
 import "./Navbar.css";
 import Logo from "../Logo/Logo";
 import {
@@ -11,8 +11,9 @@ import {
 import { AiOutlineMenu, AiOutlineClose } from "solid-icons/ai";
 import { createEffect } from "solid-js";
 import { A, useLocation, useNavigate } from "@solidjs/router";
-import Transition from "../Transition/Transition";
-import { isTransitioning, setIsTransitioning } from "../../transitionState";
+import { startRouteTransition } from "../../transitionState";
+import { theme, toggleTheme } from "../../themeState";
+import { MoonIcon, SunIcon } from "../Icons/icons";
 
 const Navbar: Component = () => {
   const [open, setOpen] = createSignal(false);
@@ -55,18 +56,7 @@ const Navbar: Component = () => {
     }
 
     closeMenu();
-
-    setIsTransitioning(true); // ✅ trigger overlay transition
-
-    // Delay navigation to let the overlay transition sweep across the screen first
-    setTimeout(() => {
-      navigate(path); // ✅ navigate to different page
-
-      // Keep overlay active until it finishes its transition/reveal
-      setTimeout(() => {
-        setIsTransitioning(false);
-      }, 1000);
-    }, 600);
+    startRouteTransition(path, navigate);
   };
 
   createEffect(() => {
@@ -179,6 +169,25 @@ const Navbar: Component = () => {
             <AiFillInstagram />
           </a>
         </li>
+        <li>
+          <button
+            type="button"
+            class="theme-toggle-btn"
+            onClick={toggleTheme}
+            aria-label={
+              theme() === "dark"
+                ? "Switch to light mode"
+                : "Switch to dark mode"
+            }
+            title={
+              theme() === "dark"
+                ? "Switch to light mode"
+                : "Switch to dark mode"
+            }
+          >
+            {theme() === "dark" ? <SunIcon /> : <MoonIcon />}
+          </button>
+        </li>
       </ul>
 
       {/* MOBILE ONLY */}
@@ -244,14 +253,25 @@ const Navbar: Component = () => {
               <li>
                 <AiFillInstagram />
               </li>
+              <li>
+                <button
+                  type="button"
+                  class="theme-toggle-btn"
+                  onClick={toggleTheme}
+                  aria-label={
+                    theme() === "dark"
+                      ? "Switch to light mode"
+                      : "Switch to dark mode"
+                  }
+                >
+                  {theme() === "dark" ? <SunIcon /> : <MoonIcon />}
+                </button>
+              </li>
             </ul>
           </div>
         </>
       )}
 
-      <Show when={isTransitioning()}>
-        <Transition />
-      </Show>
     </nav>
   );
 };

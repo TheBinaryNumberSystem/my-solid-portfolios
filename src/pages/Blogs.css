@@ -1,17 +1,57 @@
-/* .article-item {
+.article-reveal {
   opacity: 0;
-  transform: translateY(60px);
+  transform: translateY(48px);
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
 
-  animation: card-appear 0.6s ease-out forwards;
-  animation-timeline: view();
-  animation-range: entry 0% entry 40%;
+.article-slot.is-visible .article-reveal {
+  opacity: 1;
+  transform: translateY(0);
 }
-@keyframes card-appear {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+
+.article-slot:hover {
+  position: relative;
+  z-index: 20;
 }
-.article-item {
-  animation-delay: calc(var(--i) * 0.1s);
-} */
+
+/* Distinct hover border color per article card */
+.article-slot:nth-child(6n + 1) {
+  --article-accent: #4f46e5;
+}
+.article-slot:nth-child(6n + 2) {
+  --article-accent: #059669;
+}
+.article-slot:nth-child(6n + 3) {
+  --article-accent: #e11d48;
+}
+.article-slot:nth-child(6n + 4) {
+  --article-accent: #d97706;
+}
+.article-slot:nth-child(6n + 5) {
+  --article-accent: #7c3aed;
+}
+.article-slot:nth-child(6n + 6) {
+  --article-accent: #0891b2;
+}
+
+html.dark .article-slot:nth-child(6n + 1) {
+  --article-accent: #818cf8;
+}
+html.dark .article-slot:nth-child(6n + 2) {
+  --article-accent: #34d399;
+}
+html.dark .article-slot:nth-child(6n + 3) {
+  --article-accent: #fb7185;
+}
+html.dark .article-slot:nth-child(6n + 4) {
+  --article-accent: #fbbf24;
+}
+html.dark .article-slot:nth-child(6n + 5) {
+  --article-accent: #a78bfa;
+}
+html.dark .article-slot:nth-child(6n + 6) {
+  --article-accent: #22d3ee;
+}

@@ -56,7 +56,36 @@ const Experience = () => {
               <div class="timeline-content mob-timeline-content mob-timeline-items">
                 <h4 class="fw-bold mb-2 mob-Org-Title">
                   <OcOrganization2 class="me-2" />
-                  TATA Consultancy Services Pvt. Ltd.
+                  Indian Institute of Technology Kharagpur
+                </h4>
+                <p class="text-muted mb-2 d-flex align-items-center flex-wrap gap-2 mob-job-title">
+                  <span class="d-inline-flex align-items-center">
+                    <CgWorkAlt class="me-1" />
+                    Software Engineer
+                  </span>
+                  <span
+                    class="text-muted mob-dot"
+                    style={{ "font-size": "0.75rem" }}
+                  >
+                    •
+                  </span>
+                  <span class="d-inline-flex align-items-center">
+                    <VsCalendar class="me-1" />
+                    Oct. 2026 – Present
+                  </span>
+                </p>
+                <p class="text-muted mb-0 d-inline-flex align-items-center mob-location">
+                  <ImLocation class="me-1" />
+                  Kharagpur, West Bengal
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot" ref={lastDotRef}></div>
+              <div class="timeline-content mob-timeline-content mob-timeline-items">
+                <h4 class="fw-bold mb-2 mob-Org-Title">
+                  <OcOrganization2 class="me-2" />
+                  TATA Consultancy Services Ltd.
                 </h4>
                 <p class="text-muted mb-2 d-flex align-items-center flex-wrap gap-2 mob-job-title">
                   <span class="d-inline-flex align-items-center">
@@ -71,12 +100,12 @@ const Experience = () => {
                   </span>
                   <span class="d-inline-flex align-items-center">
                     <VsCalendar class="me-1" />
-                    Oct. 2024 – Present
+                    Oct. 2024 – Oct. 2026
                   </span>
                 </p>
                 <p class="text-muted mb-0 d-inline-flex align-items-center mob-location">
                   <ImLocation class="me-1" />
-                  Kolkata, India
+                  Kolkata, West Bengal
                 </p>
               </div>
             </div>

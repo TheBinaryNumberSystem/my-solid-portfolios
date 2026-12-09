@@ -7,13 +7,86 @@
 body {
   margin: 0;
   font-family: "Inter", sans-serif, system-ui;
+  background-color: #ffffff;
+  color: #1b1b1b;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
 }
 
-/* Global layout container */
+html.dark body {
+  background-color: #212228;
+  color: #f5f5f5;
+}
+
+html.dark .text-dark {
+  color: #f5f5f5 !important;
+}
+
+html.dark .text-muted {
+  color: #a1a1aa !important;
+}
+
+html.dark .border {
+  border-color: #3f3f46 !important;
+}
+
+html.dark .btn-dark {
+  background-color: #f5f5f5;
+  color: #1b1b1b;
+  border-color: #f5f5f5;
+}
+
+html.dark .btn-dark:hover {
+  background-color: #d4d4d8;
+  color: #1b1b1b;
+  border-color: #d4d4d8;
+}
+
+html.dark .btn-outline-dark {
+  color: #f5f5f5;
+  border-color: #f5f5f5;
+}
+
+html.dark .btn-outline-dark:hover {
+  background-color: #f5f5f5;
+  color: #1b1b1b;
+}
+
+/* Global layout container matching myPortfolio Layout padding */
 .layout-container {
   max-width: 1200px; /* or 1140px / 1280px */
   margin: 0 auto; /* centers content */
   padding: 0 1.5rem; /* left/right spacing */
+}
+
+.page-layout {
+  width: 100%;
+  padding: 4rem 8rem;
+}
+
+@media (max-width: 1279.98px) {
+  .page-layout {
+    padding: 3rem 6rem;
+  }
+}
+
+@media (max-width: 1023.98px) {
+  .page-layout {
+    padding: 3rem 4rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .page-layout {
+    padding: 2rem 3rem;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .page-layout {
+    padding: 2rem 1.5rem;
+  }
 }
 
 /* ========================================================================== */
@@ -22,24 +95,26 @@ body {
 .transition-layer {
   position: fixed;
   top: 0;
-  left: 0;
-  width: 100%;
+  bottom: 0;
+  right: 100%;
+  width: 100vw;
   height: 100vh;
+  pointer-events: none;
 }
 
 /* colors */
 .primary {
   background: #0d6efd; /* bootstrap primary */
-  z-index: 30;
+  z-index: 1030;
 }
 
 .light {
   /* background: #0e0f0e; */
   background: #8b8f8b;
-  z-index: 20;
+  z-index: 1020;
 }
 
 .dark {
   background: #100f0f;
-  z-index: 10;
+  z-index: 1010;
 }

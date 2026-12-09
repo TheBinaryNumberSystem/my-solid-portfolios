@@ -1,103 +1,291 @@
-.featured-ribbon {
-  position: absolute;
-  top: 20px;
-  left: -60px;
-  background: #d63384;
-  color: white;
-  padding: 10px 70px;
-  font-weight: 600;
-  font-size: 0.8rem;
-  letter-spacing: 1px;
-  transform: rotate(-45deg);
-  z-index: 10;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+.feature-project-card {
+  border-radius: 20px;
+  padding: 1.75rem 3rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.16),
+    0 8px 20px rgba(15, 23, 42, 0.08);
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
 }
 
-.four-line-truncate {
-  display: -webkit-box;
-  -webkit-line-clamp: 4; /* number of lines */
-  -webkit-box-orient: vertical;
+/* Browser Mockup Frame */
+.browser-mockup {
+  border-radius: 14px;
   overflow: hidden;
+  border: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
 }
 
-.letter-spacing-3 {
-  letter-spacing: 2px;
-  font-weight: 600;
-  font-size: 1rem;
+.browser-mockup-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background-color: #f3f4f6;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.browser-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #cbd5e1;
+}
+
+.browser-mockup-body {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.browser-mockup-img {
+  object-fit: cover;
+  display: block;
+}
+
+/* Header block (badge + title) */
+.featured-header {
+  transform: translateY(-0.65rem);
+}
+
+/* Badge */
+.featured-badge {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  background-color: #eef2ff;
+  color: #4f46e5;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
-.feature-project-card {
-  background-color: #f8fefb;
+.featured-project-title {
+  font-size: 1.75rem;
+  line-height: 1.22;
+  color: #111827;
 }
 
+/* Features List */
 .featured-project-list {
   list-style: none;
   padding-left: 0;
   margin-bottom: 0;
-  margin-left: 2.5rem;
-  margin-right: 2.5rem;
-}
-
-@media (max-width: 768px) {
-  .featured-project-list {
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-  }
-
-  .featured-project-list {
-    text-align: justify;
-  }
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
 }
 
 .featured-project-list li {
-  position: relative;
-  padding-left: 1.5rem;
-  margin: 0.35rem 0;
-  line-height: 1.6;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: #4b5563;
+  font-size: 0.96rem;
+  line-height: 1.5;
 }
 
-.featured-project-list li::before {
-  content: "\2BA9";
-  position: absolute;
-  left: 0;
-  top: 0;
+.featured-check-icon {
+  color: #6b7280;
+  font-size: 1rem;
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+}
+
+/* Tech Stack Pills */
+.featured-tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.featured-tech-pill {
+  padding: 0.3rem 0.78rem;
+  border-radius: 9999px;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Buttons */
+.featured-visit-btn,
+.featured-github-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+  font-size: 0.95rem;
   font-weight: 600;
-  color: #212529;
-}
-
-/* .feature-project-card {
-  border: 2px solid #e957b3;
-  border-radius: 20px;
-  background: #fff;
-} */
-
-/* .shadow-all {
-  box-shadow: 0 22px 40px -4px rgba(0, 0, 0, 0.32);
-} */
-
-.feature-project-card {
-  border-radius: 20px;
-  padding: 1.5rem;
-
-  /* Glass effect */
-  background: rgba(196, 162, 162, 0.08);
-  /* background: rgba(255, 255, 255, 0.08); */
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-
-  border: 1px solid rgba(255, 255, 255, 0.25);
-
-  /* ❌ No shadow */
-  box-shadow: none;
-
-  /* smooth transition */
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
   transition:
-    box-shadow 0.3s ease,
-    transform 0.3s ease;
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.25s ease;
 }
-.feature-project-card:hover {
-  /* transform: translateY(-4px); */
 
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+.featured-visit-btn::after,
+.featured-github-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 0;
+  z-index: -1;
+  transition: width 0.35s ease-in-out;
+}
+
+.featured-visit-btn:hover,
+.featured-github-btn:hover {
+  transform: translateY(-2px);
+}
+
+.featured-visit-btn:hover::after,
+.featured-github-btn:hover::after {
+  width: 100%;
+}
+
+.featured-visit-btn {
+  padding: 0.65rem 1.35rem;
+  background-color: #111827;
+  color: #ffffff;
+  border: 1.5px solid #111827;
+}
+
+.featured-visit-btn::after {
+  background-color: #ffffff;
+}
+
+.featured-visit-btn:hover {
+  color: #111827;
+}
+
+.featured-visit-btn i {
+  transition: transform 0.25s ease;
+}
+
+.featured-visit-btn:hover i {
+  transform: translate(2px, -2px);
+}
+
+.featured-github-btn {
+  padding: 0.65rem 1.25rem;
+  background-color: #ffffff;
+  color: #111827;
+  border: 1.5px solid #d1d5db;
+}
+
+.featured-github-btn::after {
+  background-color: #111827;
+}
+
+.featured-github-btn:hover {
+  border-color: #111827;
+  color: #ffffff;
+}
+
+.featured-github-btn i {
+  transition: transform 0.25s ease;
+}
+
+.featured-github-btn:hover i {
+  transform: scale(1.1);
+}
+
+/* Dark Theme */
+html.dark .feature-project-card {
+  background-color: #2b2d36;
+  border-color: #3f3f46;
+  color: #f5f5f5;
+  box-shadow:
+    0 22px 54px rgba(0, 0, 0, 0.65),
+    0 8px 22px rgba(0, 0, 0, 0.4);
+}
+
+html.dark .browser-mockup {
+  border-color: #3f3f46;
+  background-color: #212228;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+html.dark .browser-mockup-bar {
+  background-color: #18191e;
+  border-bottom-color: #3f3f46;
+}
+
+html.dark .browser-dot {
+  background-color: #52525b;
+}
+
+html.dark .featured-badge {
+  background-color: rgba(99, 102, 241, 0.2);
+  color: #a5b4fc;
+}
+
+html.dark .featured-project-title {
+  color: #f5f5f5;
+}
+
+html.dark .featured-project-list li {
+  color: #d4d4d8;
+}
+
+html.dark .featured-check-icon {
+  color: #a1a1aa;
+}
+
+html.dark .featured-tech-pill {
+  background-color: #212228;
+  border-color: #3f3f46;
+  color: #d4d4d8;
+}
+
+html.dark .featured-visit-btn {
+  background-color: #f5f5f5;
+  color: #212228;
+  border-color: #f5f5f5;
+}
+
+html.dark .featured-visit-btn::after {
+  background-color: #212228;
+}
+
+html.dark .featured-visit-btn:hover {
+  color: #f5f5f5;
+  border-color: #f5f5f5;
+}
+
+html.dark .featured-github-btn {
+  background-color: transparent;
+  color: #f5f5f5;
+  border-color: #52525b;
+}
+
+html.dark .featured-github-btn::after {
+  background-color: #f5f5f5;
+}
+
+html.dark .featured-github-btn:hover {
+  border-color: #f5f5f5;
+  color: #212228;
+}
+
+@media (max-width: 991.98px) {
+  .feature-project-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .featured-project-title {
+    font-size: 1.45rem;
+  }
 }

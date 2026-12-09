@@ -1,7 +1,7 @@
 import FeaturedProjects from "../components/Featured Project/FeaturedProjects";
 import ProjectCards from "../components/Projects Cards/ProjectCards";
-import projectImg from "../assets/DSC_3428.JPG";
-import anotherImg from "../assets/DSC_3418.JPG";
+import projectImg from "../assets/DSC_3428.jpg";
+import anotherImg from "../assets/DSC_3418.jpg";
 import { For } from "solid-js";
 import PageTransition from "../PageTransition";
 
@@ -49,7 +49,7 @@ const projects = [
 export default function Projects() {
   return (
     <PageTransition>
-      <div class="container my-5">
+      <div class="page-layout">
         {/* Header */}
         <header class="mb-5 text-center">
           <h1 class="fw-bold display-5 mb-3">Imagination into Reality</h1>

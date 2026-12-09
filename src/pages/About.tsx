@@ -1,8 +1,9 @@
 import type { Component } from "solid-js";
 import "./About.css";
-import profileImg from "../assets/DSC_3418.JPG";
+import profileImg from "../assets/DSC_3418.jpg";
 import Experience from "../components/Experience/Experience";
 import Skills from "../components/Skills/Skills";
+import OperationalSkills from "../components/OperationalSkills/OperationalSkills";
 import Education from "../components/Education/Education";
 import Achievements from "../components/Achievements/Achievements";
 import ProfileFlip from "../components/ProfileFlip/ProfileFlip";
@@ -13,13 +14,12 @@ import PageTransition from "../PageTransition";
 const About: Component = () => {
   return (
     <PageTransition>
-      <div class="container my-5 about-page">
+      <div class="page-layout about-page">
         {/* Header */}
         <header class="mb-5 text-center">
-          <h1 class="fw-bold display-5 mb-3">Passion Fuels Purpose!</h1>
+          <h1 class="fw-bold display-5 mb-3">Engineering Beyond Code!</h1>
           <p class="text-muted fs-5">
-            Building meaningful software through curiosity, discipline, and
-            continuous learning.
+            Exploring AI, building software, ensuring quality, and driving innovation.
           </p>
         </header>
 
@@ -29,47 +29,59 @@ const About: Component = () => {
           <div class="col-12 col-md-8 order-2 order-md-1 p-4">
             <h2 class="fw-bold mb-3">About Me</h2>
 
-            <p class="text-justify fs-6">
-              Hi! I'm <span class="fw-bold fst-italic">Abhishek</span> — a
-              software engineer who enjoys turning ideas into clean, scalable,
-              and user-focused web applications. I care deeply about writing
-              maintainable code, building thoughtful interfaces, and
-              continuously improving my craft through real-world projects.
-              Born and raised in a Muslim family in Rameswaram, Tamil Nadu,
-              Kalam studied physics and aerospace engineering. He spent the
-              next four decades as a scientist and science administrator,
-              mainly at the Defence Research and Development Organisation
-              (DRDO) and Indian Space Research Organisation (ISRO).
-            </p>
+            
+<p class="text-justify fs-6">
+  Hi! I'm <span class="fw-bold fst-italic">Abhishek Goswami</span> — a
+  Software Engineer passionate about building intelligent, scalable, and
+  reliable software solutions. My professional journey spans{" "}
+  <span class="fw-bold">
+    Software Development, Quality Assurance, Test Automation, and Software
+    Operations
+  </span>
+  , giving me a broader perspective on the software development lifecycle.
+</p>
 
-            <p class="text-justify fs-6">
-              I enjoy working across the{" "}
-              <span class="fw-bold">full stack</span>, with a focus on modern{" "}
-              <span class="fw-bold">JavaScript frameworks</span>, strong
-              fundamentals, and writing maintainable code. I believe in
-              continuous learning and improving through hands-on projects. And
-              was intimately involved in India's civilian space programme and
-              military missile development efforts. He was known as the
-              "Missile Man of India" for his work on the development of
-              ballistic missile
-            </p>
+<p class="text-justify fs-6">
+  Currently, I work as a{" "}
+  <span class="fw-bold">Software Engineer at IIT Kharagpur</span>,
+  contributing to software development, application operations, and the
+  integration of digital solutions within the institute's ecosystem. My
+  role involves bridging technical development with operational
+  coordination to help deliver and maintain reliable applications.
+</p>
 
-            <p class="text-justify fs-6">
-              My goal is to grow as a{" "}
-              <span class="fw-bold">software engineer</span> and make a
-              positive impact on the world through my work. Launch vehicle
-              technology. He also played a pivotal organisational, technical,
-              and political role in Pokhran-II nuclear tests in 1998, India's
-              second such test after the first test in 1974.
-            </p>
-            <p class="text-justify fs-6">
-              He served as the 11th President of India from 2002 to 2007. A
-              career scientist who never held political office before becoming
-              president, Kalam was widely regarded as the "People's
-              President". He was honoured with India's three highest civilian
-              awards: the Padma Vibhushan in 1990, the Padma Bhushan in 1981
-              and the Bharat Ratna in 2008.
-            </p>
+<p class="text-justify fs-6">
+  Previously, I worked at{" "}
+  <span class="fw-bold">
+    Tata Consultancy Services (TCS)
+  </span>{" "}
+  as a QA Engineer, where I gained hands-on experience in functional and
+  end-to-end testing, API testing, test automation, and AI-assisted quality
+  engineering. I have worked with technologies and tools such as{" "}
+  <span class="fw-bold">
+    Playwright, Robot Framework, Postman, and Jira
+  </span>
+  , with an emphasis on improving testing efficiency and software
+  reliability.
+</p>
+
+<p class="text-justify fs-6">
+  My technical interests extend across{" "}
+  <span class="fw-bold">
+    Full-Stack Development, Artificial Intelligence, Automation, and
+    modern software engineering practices
+  </span>
+  . I enjoy exploring emerging technologies, experimenting with ideas,
+  and building practical solutions that address real-world problems.
+  I believe great software is not just about writing code — it's about
+  solving the right problems, ensuring quality, and continuously evolving
+  with technology. My goal is to keep learning, engineering meaningful
+  solutions, and creating an impact through technology.
+</p>
+
+{/* <p class="text-justify fs-6">I believe great software is not just about writing code — it's about solving the right problems, ensuring quality, and continuously evolving with technology.</p>
+
+<p class="text-justify fs-6"><span class="fw-bold">My goal is to keep learning, engineering meaningful solutions, and creating an impact through technology.</span></p> */}
           </div>
 
           {/* Image */}
@@ -80,6 +92,7 @@ const About: Component = () => {
         <Achievements />
         <Experience />
         <Skills />
+        <OperationalSkills />
         <Education />
       </div>
     </PageTransition>

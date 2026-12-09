@@ -41,7 +41,7 @@ const Education = () => {
   });
 
   return (
-    <section class="container my-5 experience-section ">
+    <section class="container experience-section education-section">
       <h2 class="display-4 fw-bold mb-5 text-center">Education</h2>
 
       <div class="row justify-content-center mob-edu">

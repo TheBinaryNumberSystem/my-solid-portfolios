@@ -1,4 +1,12 @@
+.about-page {
+  padding-bottom: 2.5rem;
+}
+
 .text-justify {
   text-align: justify !important;
+}
+
+html.dark .about-page .border {
+  background-color: #2b2d36;
 }
 

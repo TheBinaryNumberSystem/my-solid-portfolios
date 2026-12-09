@@ -6,12 +6,19 @@
   margin-bottom: 14px;
   overflow: visible;
   background: #fafafa;
-  transition: background 0.2s;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
   box-shadow: 3px 3px 0px #000;
 }
 
 .article-row:hover {
-  background: #f5f5f5;
+  background: #ffffff;
+  border-color: var(--article-accent, #4f46e5);
+  box-shadow: 4px 4px 0px var(--article-accent, #4f46e5);
+  transform: translate(-1px, -2px);
 }
 
 .row-content {
@@ -80,22 +87,6 @@
   object-fit: cover;
 }
 
-.underline-bar {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  height: 2px;
-  width: 0%;
-  /* background: #3bea95; */
-  background: #c0392b;
-  border-radius: 0 0 6px 6px;
-  transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.article-row:hover .underline-bar {
-  width: 100%;
-}
-
 .article-link {
   text-decoration: none;
   color: inherit;
@@ -143,4 +134,32 @@
     overflow: hidden;
     text-overflow: ellipsis;
   }
+}
+
+html.dark .article-row {
+  background: #2b2d36;
+  border-color: #52525b;
+  box-shadow: 3px 3px 0px #f5f5f5;
+}
+
+html.dark .article-row:hover {
+  background: #333642;
+  border-color: var(--article-accent, #818cf8);
+  box-shadow: 4px 4px 0px var(--article-accent, #818cf8);
+}
+
+html.dark .article-title {
+  color: #f5f5f5;
+}
+
+html.dark .article-read {
+  color: #a1a1aa;
+}
+
+html.dark .article-date {
+  color: #f87171;
+}
+
+html.dark .preview-image {
+  border-color: #3f3f46;
 }
