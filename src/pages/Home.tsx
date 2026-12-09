@@ -41,6 +41,7 @@ export default function Home() {
                   <span class="home-role-dot" aria-hidden="true"></span>
                   Quality Engineering
                 </span>
+                <div class="home-role-break" aria-hidden="true"></div>
                 <span class="home-role-pill" role="listitem">
                   <span class="home-role-dot" aria-hidden="true"></span>
                   Full-Stack Development

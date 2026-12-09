@@ -66,12 +66,16 @@
     color 0.22s ease;
 }
 
-.home-role-pill:nth-child(2) {
+.home-role-pill:nth-of-type(2) {
   --pill-rgb: 16, 185, 129;
 }
 
-.home-role-pill:nth-child(3) {
+.home-role-pill:nth-of-type(3) {
   --pill-rgb: 124, 58, 237;
+}
+
+.home-role-break {
+  display: none;
 }
 
 .home-role-pill:hover {
@@ -137,19 +141,30 @@
   }
 }
 
+@media (max-width: 767.98px) {
+  .home-tagline {
+    row-gap: 0.35rem;
+    column-gap: 0.45rem;
+  }
+  .home-role-break {
+    display: block;
+    flex-basis: 100%;
+    height: 0;
+  }
+  .home-role-pill {
+    padding: 0.34rem 0.68rem;
+    font-size: clamp(0.72rem, 3.1vw, 0.86rem);
+    gap: 0.38rem;
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 639.98px) {
   .home-layout {
-    padding: 1.5rem 2rem 2rem 2rem;
+    padding: 1.5rem 1.25rem 2rem 1.25rem;
   }
   .home-title {
     font-size: 2.25rem;
-  }
-  .home-tagline {
-    gap: 0.5rem;
-  }
-  .home-role-pill {
-    padding: 0.36rem 0.8rem;
-    font-size: 0.85rem;
   }
 }
 
@@ -233,11 +248,11 @@ html.dark .home-role-pill {
   color: #e4e4e7;
 }
 
-html.dark .home-role-pill:nth-child(2) {
+html.dark .home-role-pill:nth-of-type(2) {
   --pill-rgb: 52, 211, 153;
 }
 
-html.dark .home-role-pill:nth-child(3) {
+html.dark .home-role-pill:nth-of-type(3) {
   --pill-rgb: 167, 139, 250;
 }
 
