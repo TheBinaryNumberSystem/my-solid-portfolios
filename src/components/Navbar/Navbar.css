@@ -284,6 +284,8 @@ html.dark .menu-wrapper .social-links {
     opacity: 1;
     transform: translate(-50%, -20%) scale(1);
     pointer-events: auto;
+    touch-action: none;
+    overscroll-behavior: contain;
   }
 
   .menu-wrapper {
@@ -307,6 +309,8 @@ html.dark .menu-wrapper .social-links {
     background: rgba(0, 0, 0, 0.4);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
+    touch-action: none;
+    overscroll-behavior: contain;
     z-index: 998;
   }
 
