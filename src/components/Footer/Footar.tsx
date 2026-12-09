@@ -5,7 +5,7 @@ import { FaRegularHeart } from "solid-icons/fa";
 const Footar: Component = () => {
   const subject = encodeURIComponent("Contact from Portfolio");
   const body = encodeURIComponent(
-    "Hi Abhishek,\n\nI visited your portfolio and would like to connect.\n"
+    "Hi Abhishek,\n\nI visited your portfolio and would like to connect.\n\n\nRegards,\n"
   );
 
   return (
