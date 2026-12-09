@@ -16,7 +16,7 @@ const About: Component = () => {
     <PageTransition>
       <div class="page-layout about-page">
         {/* Header */}
-        <header class="mb-5 text-center">
+        <header class="mb-5 text-center mobile-single-line-header">
           <h1 class="fw-bold display-5 mb-3">Engineering Beyond Code!</h1>
           <p class="text-muted fs-5">
             Exploring AI, building software, ensuring quality, and driving innovation.
