@@ -110,6 +110,11 @@ html.dark .hire-container:hover .center-btn {
     width: 100px;
     height: 100px;
   }
+  .circle-text-svg {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+  }
   .center-btn {
     width: 60px;
     height: 60px;
