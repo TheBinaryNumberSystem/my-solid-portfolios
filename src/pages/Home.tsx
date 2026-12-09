@@ -33,13 +33,20 @@ export default function Home() {
                 Building Ideas Into Reliable Software.
               </h1>
 
-              <p class="home-tagline">
-                <span>Software Engineering</span>
-                <span class="home-tagline-dot" aria-hidden="true">·</span>
-                <span>Full-Stack Development</span>
-                <span class="home-tagline-dot" aria-hidden="true">·</span>
-                <span>Quality Engineering</span>
-              </p>
+              <div class="home-tagline" role="list" aria-label="Core disciplines">
+                <span class="home-role-pill" role="listitem">
+                  <span class="home-role-dot" aria-hidden="true"></span>
+                  Software Engineering
+                </span>
+                <span class="home-role-pill" role="listitem">
+                  <span class="home-role-dot" aria-hidden="true"></span>
+                  Full-Stack Development
+                </span>
+                <span class="home-role-pill" role="listitem">
+                  <span class="home-role-dot" aria-hidden="true"></span>
+                  Quality Engineering
+                </span>
+              </div>
 
               {/* Resume Button */}
               <div class="d-flex justify-content-lg-start justify-content-center">
