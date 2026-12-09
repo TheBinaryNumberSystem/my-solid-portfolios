@@ -25,7 +25,7 @@ export default function App({ Component, pageProps }) {
       >
         <NavBar />
         <AnimatePresence mode="wait">
-          <Component key={router.asPath} {...pageProps} />;
+          <Component key={router.asPath} {...pageProps} />
         </AnimatePresence>
         <Footer />
       </main>
