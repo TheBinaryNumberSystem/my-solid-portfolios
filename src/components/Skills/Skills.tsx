@@ -52,11 +52,11 @@ const Skills = () => {
 
     const rings = 5;
     // const maxRadius = 620;
-    const maxRadius = window.innerWidth <= 768 ? 580 : 620;
+    const maxRadius = window.innerWidth <= 768 ? 595 : 620;
 
     const ringGap = maxRadius / rings;
     // const yScale = 0.45;
-    const yScale = window.innerWidth <= 768 ? 0.75 : 0.45;
+    const yScale = window.innerWidth <= 768 ? 0.78 : 0.45;
     let startTime: number | null = null;
     const duration = 3000; // ms
     let animated = false;
@@ -118,7 +118,7 @@ const Skills = () => {
         const y = cy + eased * (targetY - cy);
 
         // FONT
-        ctx.font = `${isMobile ? "bold 25px" : "600 14px"} Inter, system-ui, sans-serif`;
+        ctx.font = `${isMobile ? "bold 29px" : "600 14px"} Inter, system-ui, sans-serif`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
 
@@ -127,7 +127,7 @@ const Skills = () => {
 
         // CENTER SKILL (Tech Skills)
         if (skill.name === "Tech Skills") {
-          const radius = isMobile ? 55 : 35;
+          const radius = isMobile ? 60 : 35;
           const xScale = 1.4;
 
           ctx.fillStyle = pillBg;
@@ -199,7 +199,7 @@ const Skills = () => {
           ref={canvasRef}
           width={1200}
           // height={650}
-          height={window.innerWidth <= 768 ? 900 : 650}
+          height={window.innerWidth <= 768 ? 960 : 650}
           class="skills-canvas w-100 mobile-canvas"
         />
       </div>

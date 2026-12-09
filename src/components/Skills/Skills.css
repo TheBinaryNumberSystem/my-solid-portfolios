@@ -60,15 +60,17 @@
 ================================ */
 
 @media (max-width: 768px) {
-  /* Remove any left offset */
-  /* .mobile-skill {
-    margin-left: 0 !important;
-  } */
+  .skills-section {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    overflow: visible !important;
+  }
 
   /* Canvas wrapper fix */
   .skills-canvas-wrapper {
     padding: 0 !important;
-    margin: 0 auto !important;
+    margin: 0 -0.75rem !important;
+    width: calc(100% + 1.5rem) !important;
   }
 
   .mobile-skill {
