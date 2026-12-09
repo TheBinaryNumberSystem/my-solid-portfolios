@@ -55,3 +55,18 @@ html.dark .article-slot:nth-child(6n + 5) {
 html.dark .article-slot:nth-child(6n + 6) {
   --article-accent: #22d3ee;
 }
+
+@media (max-width: 768px) {
+  .blogs-page .mobile-single-line-header {
+    margin-bottom: 0.75rem !important;
+  }
+
+  .blogs-page .mobile-single-line-header p {
+    margin-bottom: 0 !important;
+  }
+
+  .blogs-page .blogs-featured-row {
+    padding-top: 0.5rem !important;
+    --bs-gutter-y: 1.5rem;
+  }
+}
