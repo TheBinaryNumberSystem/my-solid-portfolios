@@ -1,4 +1,13 @@
+.hire-wrapper {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 997;
+}
+
 .hire-container {
+  display: block;
+  text-decoration: none;
   position: relative;
   width: 160px;
   height: 160px;
@@ -93,6 +102,10 @@ html.dark .hire-container:hover .center-btn {
 
 /* Base rules for mobile screens */
 @media (max-width: 991.98px) {
+  .hire-wrapper {
+    bottom: 12px;
+    left: 12px;
+  }
   .hire-container {
     width: 100px;
     height: 100px;

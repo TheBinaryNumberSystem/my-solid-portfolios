@@ -1,25 +1,21 @@
 import "./HireMe.css";
 
 export default function HireMeButton() {
-  const handleClick = () => {
-    const subject = encodeURIComponent("Hiring Inquiry");
-    const body = encodeURIComponent(
-      "Hi Abhishek,\n\nI came across your portfolio and would like to connect with you regarding an opportunity.\n\nThanks.",
-    );
+  const subject = encodeURIComponent("Hiring Inquiry - Portfolio");
+  const body = encodeURIComponent(
+    "Hi Abhishek,\n\nI just came across your portfolio, and I liked your work! I would love to connect with you regarding a potential opportunity or collaboration.\n\nLooking forward to hearing from you.\n\nRegards,\n",
+  );
+  const mailtoHref = `mailto:myselfabhi27@gmail.com?subject=${subject}&body=${body}`;
 
-    window.location.href = `mailto:your-email@example.com?subject=${subject}&body=${body}`;
-  };
-
-  // const text = "Web Developer • Quality Engineer • ";
-  // const text = "Web Developer • Quality Engineer •";
-  // const text = "Web Developer • Quality Engineer • Web Developer • Quality Engineer • ";
   const text = "Software Engineer • Web Developer • Quality Engineer • ";
 
   return (
-    <div class="hire-container">
-      <div class="center-btn" onClick={handleClick}>
-        Hire Me
-      </div>
+    <a
+      href={mailtoHref}
+      class="hire-container"
+      aria-label="Send an email to Abhishek"
+    >
+      <div class="center-btn">Hire Me</div>
 
       {/* SVG Circular Text */}
       <svg class="circle-svg" viewBox="0 0 200 200">
@@ -36,6 +32,6 @@ export default function HireMeButton() {
           </textPath>
         </text>
       </svg>
-    </div>
+    </a>
   );
 }

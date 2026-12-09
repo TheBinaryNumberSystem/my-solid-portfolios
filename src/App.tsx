@@ -2,6 +2,7 @@ import { createEffect } from "solid-js";
 import { useLocation } from "@solidjs/router";
 import Navbar from "./components/Navbar/Navbar.tsx";
 import Footar from "./components/Footer/Footar.tsx";
+import HireMeButton from "./components/Hire Me/HireMe.tsx";
 import Transition from "./components/Transition/Transition.tsx";
 import { transitionPhase, triggerEnterTransition } from "./transitionState";
 
@@ -27,6 +28,9 @@ function App(props: any) {
         <Navbar />
         <main style="flex: 1;">{props.children}</main>
         <Footar />
+      </div>
+      <div class="hire-wrapper">
+        <HireMeButton />
       </div>
     </>
   );

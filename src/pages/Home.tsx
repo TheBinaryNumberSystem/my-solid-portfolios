@@ -1,6 +1,5 @@
 import aiprofile from "../assets/aiProfilePic.jpeg";
 import bulb from "../assets/light_icon.svg";
-import HireMeButton from "../components/Hire Me/HireMe";
 import { LinkArrow } from "../components/Icons/icons";
 import PageTransition from "../PageTransition";
 import "./Home.css";
@@ -66,11 +65,6 @@ export default function Home() {
             </div>
           </div>
         </PageTransition>
-      </div>
-
-      {/* Hire Me Button */}
-      <div class="hire-wrapper">
-        <HireMeButton />
       </div>
     </div>
   );
