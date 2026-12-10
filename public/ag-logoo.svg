@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#000000" />
+  <path
+    fill="#ffffff"
+    fill-rule="evenodd"
+    d="M18.7 12H26.3L34.5 52H28.38L26.24 41.56H18.76L16.62 52H10.5ZM22.5 23.34L19.9 36.04H25.1Z"
+  />
+  <path
+    fill="#ffffff"
+    d="M58.34 19.72A13.7 20.4 0 1 0 61.1 32V29.6H45.8V35.4H54.89A7.7 14.64 0 1 1 53.55 23.19Z"
+  />
+</svg>
