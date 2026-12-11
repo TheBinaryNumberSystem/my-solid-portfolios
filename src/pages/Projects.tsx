@@ -8,6 +8,14 @@ import projectImg5 from "../assets/projects/cover.jpg";
 import projectImg6 from "../assets/projects/react_pizza_menu_card.jpg";
 import projectImg7 from "../assets/projects/far_away.png";
 import projectImg8 from "../assets/projects/eat_n_split_cover_1796901272848.jpg";
+import projectImg9 from "../assets/projects/usepopcorn_cover_1796969581205.jpg";
+import projectImg10 from "../assets/projects/tab_component_1.jpg";
+import projectImg11 from "../assets/projects/react_quiz.jpg";
+import projectImg12 from "../assets/projects/atomic_blog_1.jpg";
+import projectImg13 from "../assets/projects/workout_timer.jpg";
+import projectImg14 from "../assets/projects/react_redux_bank.jpg";
+import projectImg15 from "../assets/projects/crud_app_react_cover.jpg";
+import projectImg16 from "../assets/projects/react_code_editor.jpg";
 // import projectImg3 from "../assets/projects/aspnet_crud_n_auth.jpg";
 // import projectImg from "../assets/projects/destate.jpeg";
 // import anotherImg from "../assets/DSC_3418.jpg";
@@ -71,6 +79,62 @@ const projects = [
     description: "Eat-n-Split is an interactive React web application for managing shared expenses and splitting bills with friends. You can add new friends with custom avatars, enter a bill total along with each person's share, choose who paid, and instantly see color-coded running balances (₹) showing who owes whom. Built with React 18 and clean CSS Grid layouts for a fast, responsive experience.",
     visitLink: "https://soft-pony-c75c6b.netlify.app",
     githubLink: "https://github.com/TheBinaryNumberSystem/Eat-n-Split",
+  },
+  {
+    image: projectImg9,
+    title: "usePopcorn — Movie Discovery & Watchlist App",
+    description: "A responsive React movie search and watchlist tracker powered by the OMDb API, featuring custom 10-star ratings, live stats, and persistent localStorage storage.",
+    visitLink: "https://marvelous-donut-32f907.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/UsePopcorn",
+  },
+  {
+    image: projectImg10,
+    title: "Interactive Tab Component",
+    description: "A lightweight React UI featuring multi-tab switching, toggleable details, functional counters, and instant or 2-second undo.",
+    visitLink: "https://gentle-kringle-9c3111.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Tab-Component_in-React",
+  },
+  {
+    image: projectImg11,
+    title: "The React Quiz",
+    description: "An interactive, timed 15-question React knowledge quiz built with React 18, useReducer, and the Context API—featuring live progress tracking, highscore persistence, and a Netlify serverless API.",
+    visitLink: "https://fabulous-pasca-a20da4.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/React-Quiz-9bb87",
+  },
+  {
+    image: projectImg12,
+    title: "Atomic Blog",
+    description: "Minimalist React blog feed showcasing Context state management, instant filtering, and an interactive post archive.",
+    visitLink: "https://ornate-gingersnap-60811c.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Atomic-Blog",
+  },
+  {
+    image: projectImg13,
+    title: "Workout Timer",
+    description: "A React workout duration calculator that estimates total session time from your selected routine, number of sets, exercise pace, and break length, with quick manual time adjustments and optional audio feedback.",
+    visitLink: "https://marvelous-haupia-c45ad5.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Workout-Timer",
+  },
+  {
+    image: projectImg14,
+    title: "React-Redux Bank",
+    description: "A lightweight banking simulator built with React and Redux Toolkit supporting customer onboarding, multi-currency deposits via live exchange rates, withdrawals, and loan management.",
+    visitLink: "https://melodic-kataifi-208e69.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/React_Redux_Bank",
+  },
+  {
+    image: projectImg15,
+    title: "UMS — CRUD App in React",
+    description: "A responsive User Management CRUD web application built with React, React Router, Axios, and Tailwind CSS, featuring live search by name and full Create, Read, Update, and Delete workflows. Uses a built-in Vite API middleware backed by db.json for zero-setup local development and Vercel Serverless Functions connected to Neon Postgres for persistent cloud storage.",
+    visitLink: "https://crud-app-react-mu.vercel.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/CRUD-Application-in-React",
+  },
+  {
+    image: projectImg16,
+    title: "React (JavaScript) Code Editor",
+    description: "It is a lightweight, browser-based React (JavaScript) code editor built with React, react-simple-code-editor, PrismJS, and Tailwind CSS. It features a clean VS Code Dark+ (prism-vsc-dark-plus) syntax-highlighted editing experience inside a macOS-inspired window with one-click clipboard copying.",
+    visitLink: "https://astounding-starburst-f84922.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/reactcodeeditor",
   },
 ];
 
