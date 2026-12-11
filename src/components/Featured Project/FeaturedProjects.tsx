@@ -1,23 +1,23 @@
 import { For, type Component } from "solid-js";
 import "./FeaturedProjects.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import projectImg from "../../assets/DSC_3428.jpg";
+import projectImg from "../../assets/projects/nextgen_auth.jpeg";
 
 const features = [
-  "Built using MERN stack with secure user authentication",
-  "Dynamic routing and smooth page transitions",
-  "Full CRUD operations for property listings",
-  "Clean, responsive UI with property search and filtering",
-  "Optimized for seamless end-to-end user experience",
+  "Full-stack serverless auth with Next.js 16, Auth.js v5, Prisma, and Neon PostgreSQL.",
+  "Credentials, Google, and GitHub OAuth with account-linking protection.",
+  "Tokenized email verification and 2FA OTP delivery via automated email.",
+  "Role-Based Access Control across Server Components, API routes, and Server Actions.",
+  "Strict password and anti-reuse rules with real-time form validation.",
 ];
 
 const techStack = [
-  "MongoDB",
-  "Express",
-  "React",
-  "Node.js",
-  "Tailwind CSS",
-  "Redux",
+  "Neon PostgreSQL",
+  "Auth.js v5",
+  "Prisma ORM",
+  "TypeScript",
+  "Resend",
+  "Nodemailer",
 ];
 
 const FeaturedProjectCard: Component = () => {
@@ -50,7 +50,7 @@ const FeaturedProjectCard: Component = () => {
               <span class="featured-badge mb-2">Featured Project</span>
 
               <h2 class="fw-bold mb-2 featured-project-title">
-                dEstate: A MERN Full Stack Real Estate Application
+                NextGen Authentication System
               </h2>
             </div>
 
@@ -73,7 +73,7 @@ const FeaturedProjectCard: Component = () => {
 
             <div class="d-flex flex-wrap align-items-center gap-3 pt-2 featured-actions">
               <a
-                href="https://github.com/TheBinaryNumberSystem/dEstate---A-MERN-Full-Stack-Real-Estate-Application"
+                href="https://nextgen-authjs-js.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="featured-visit-btn"
@@ -82,7 +82,7 @@ const FeaturedProjectCard: Component = () => {
                 <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
               </a>
               <a
-                href="https://github.com/TheBinaryNumberSystem/dEstate---A-MERN-Full-Stack-Real-Estate-Application"
+                href="https://github.com/TheBinaryNumberSystem/NextGen-Auth"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="featured-github-btn"

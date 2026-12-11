@@ -53,7 +53,8 @@
 .project-card {
   position: relative;
   height: 410px;
-  background-color: #d0d0d0;
+  background-color: #dddddd;
+  /* background-color: #d0d0d0; */
   box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
   transition: transform 0.25s ease;
 }

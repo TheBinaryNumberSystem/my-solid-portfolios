@@ -1,13 +1,22 @@
 import FeaturedProjects from "../components/Featured Project/FeaturedProjects";
 import ProjectCards from "../components/Projects Cards/ProjectCards";
-import projectImg from "../assets/DSC_3428.jpg";
-import anotherImg from "../assets/DSC_3418.jpg";
+import projectImg1 from "../assets/projects/destate.jpeg";
+import projectImg2 from "../assets/projects/taskflow-cover.png";
+import projectImg3 from "../assets/projects/aspnet_crud_auth_thumbnail_1796889048930.jpg";
+import projectImg4 from "../assets/projects/exam_prep_pdf_gen.jpg";
+import projectImg5 from "../assets/projects/cover.jpg";
+import projectImg6 from "../assets/projects/react_pizza_menu_card.jpg";
+import projectImg7 from "../assets/projects/far_away.png";
+import projectImg8 from "../assets/projects/eat_n_split_cover_1796901272848.jpg";
+// import projectImg3 from "../assets/projects/aspnet_crud_n_auth.jpg";
+// import projectImg from "../assets/projects/destate.jpeg";
+// import anotherImg from "../assets/DSC_3418.jpg";
 import { For } from "solid-js";
 import PageTransition from "../PageTransition";
 
 const projects = [
   {
-    image: projectImg,
+    image: projectImg1,
     title: "dEstate: A MERN Full Stack Real Estate Application",
     description:
       "Developed a full-stack web application utilizing MERN stack, featuring user authentication, dynamic routing, and CRUD operations for listings, ensuring a seamless user experience.",
@@ -15,34 +24,53 @@ const projects = [
     githubLink: "https://github.com/your-repo",
   },
   {
-    image: anotherImg,
-    title: "Another Project",
-    description: "This is another project description.",
-    visitLink: "https://your-second-site.com",
-    githubLink: "https://github.com/your-second-repo",
+    image: projectImg2,
+    title: "TaskFlow - Task Management System",
+    description: "A TypeScript/JavaScript-powered task management platform built with React and Node.js microservices for secure task tracking and workflow organization.",
+    visitLink: "https://client-dusky-eight-76.vercel.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/TaskFlow-TypeScript-App",
   },
   {
-    image: projectImg,
-    title: "dEstate: A MERN Full Stack Real Estate Application",
-    description:
-      "Developed a full-stack web application utilizing MERN stack, featuring user authentication, dynamic routing, and CRUD operations for listings, ensuring a seamless user experience.",
+    image: projectImg3,
+    title: "ASP.NET Core CRUD & Auth Suite",
+    description: "ASP.NET Core MVC & Web API — CRUD & Auth Suite Built a multi-project ASP.NET Core (.NET 8/10) showcase featuring full MVC CRUD workflows with Entity Framework Core and SQL Server, Cookie-based Authentication with BCrypt/Identity password hashing, Role-Based Access Control (Admin-protected actions), and a layered RESTful Web API with DTO validation, global exception middleware, and Swagger documentation.",
     visitLink: "https://your-live-site.com",
     githubLink: "https://github.com/your-repo",
   },
   {
-    image: projectImg,
-    title: "dEstate: A MERN Full Stack Real Estate Application",
-    description:
-      "Developed a full-stack web application utilizing MERN stack, featuring user authentication, dynamic routing, and CRUD operations for listings, ensuring a seamless user experience.",
-    visitLink: "https://your-live-site.com",
-    githubLink: "https://github.com/your-repo",
+    image: projectImg4,
+    title: "ExamPDF — JSON-to-PDF MCQ Generator",
+    description: "It is a lightweight Python CLI tool built with ReportLab that validates structured JSON multiple-choice question banks and compiles them into formatted A4 study PDFs with bolded correct answers and explanations.",
+    visitLink: "https://github.com/TheBinaryNumberSystem/exam_prep_pdf_generator",
+    githubLink: "https://github.com/TheBinaryNumberSystem/exam_prep_pdf_generator",
   },
   {
-    image: anotherImg,
-    title: "Another Project",
-    description: "This is another project description.",
-    visitLink: "https://your-second-site.com",
-    githubLink: "https://github.com/your-second-repo",
+    image: projectImg5,
+    title: "Interactive Stepper Component in React",
+    description: "Implemented a collapsible 3-step interactive stepper (Steps) with Previous/Next navigation, active step indicators, and reusable StepMessage and Button components using useState and children props.",
+    visitLink: "https://zesty-fox-81876e.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Stepper_in_React",
+  },
+  {
+    image: projectImg6,
+    title: "Fast React Pizza Co. — Pizza Menu Card in React",
+    description: "A responsive React 18 pizza restaurant menu card featuring dynamic menu rendering, sold-out item indicators, and live time-based open/closed store status.",
+    visitLink: "https://fast-react-pizza-byabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Pizza_Menu_Card_in_React",
+  },
+  {
+    image: projectImg7,
+    title: "Far Away — Smart Travel Packing List",
+    description: "A clean React packing checklist to add trip items, sort gear, and track packing progress in real time.",
+    visitLink: "https://jocular-torte-915a7d.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Far_Away---Pack_Your_Backpack",
+  },
+  {
+    image: projectImg8,
+    title: "Eat-n-Split — Shared Expense & Bill Splitter",
+    description: "Eat-n-Split is an interactive React web application for managing shared expenses and splitting bills with friends. You can add new friends with custom avatars, enter a bill total along with each person's share, choose who paid, and instantly see color-coded running balances (₹) showing who owes whom. Built with React 18 and clean CSS Grid layouts for a fast, responsive experience.",
+    visitLink: "https://soft-pony-c75c6b.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Eat-n-Split",
   },
 ];
 
