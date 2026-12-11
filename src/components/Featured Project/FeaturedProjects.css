@@ -1,8 +1,7 @@
 .feature-project-card {
   border-radius: 20px;
   padding: 1.75rem 3rem;
-  background-color: #f6f6f6;
-  /* background-color: #ffffff; */
+  background-color: #ffffff;
   border: 1px solid #e5e7eb;
   box-shadow:
     0 20px 50px rgba(15, 23, 42, 0.16),
