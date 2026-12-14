@@ -1,12 +1,16 @@
 import FeaturedProjects from "../components/Featured Project/FeaturedProjects";
 import ProjectCards from "../components/Projects Cards/ProjectCards";
-import projectImg1 from "../assets/projects/destate.jpeg";
-import projectImg2 from "../assets/projects/taskflow-cover.png";
-import projectImg3 from "../assets/projects/aspnet_crud_auth_thumbnail_1796889048930.jpg";
+import projectImg1 from "../assets/projects/destate_portfolio_cover_1.jpg";
+// import projectImg1 from "../assets/projects/destate_cover_3.jpg";
+import projectImg2 from "../assets/projects/taskflow_portfolio_cover.jpg";
+// import projectImg2 from "../assets/projects/taskflow_ui_cover.jpg";
+import projectImg3 from "../assets/projects/aspnet_core_crud_auth_cover.jpg";
+// import projectImg3 from "../assets/projects/aspnet_crud_auth_thumbnail_1796889048930.jpg";
 import projectImg4 from "../assets/projects/exam_prep_pdf_gen.jpg";
 import projectImg5 from "../assets/projects/cover.jpg";
 import projectImg6 from "../assets/projects/react_pizza_menu_card.jpg";
-import projectImg7 from "../assets/projects/far_away.png";
+import projectImg7 from "../assets/projects/far_away_cover.jpg";
+// import projectImg7 from "../assets/projects/far_away.png";
 import projectImg8 from "../assets/projects/eat_n_split_cover_1796901272848.jpg";
 import projectImg9 from "../assets/projects/usepopcorn_cover_1796969581205.jpg";
 import projectImg10 from "../assets/projects/tab_component_1.jpg";
@@ -16,6 +20,9 @@ import projectImg13 from "../assets/projects/workout_timer.jpg";
 import projectImg14 from "../assets/projects/react_redux_bank.jpg";
 import projectImg15 from "../assets/projects/crud_app_react_cover.jpg";
 import projectImg16 from "../assets/projects/react_code_editor.jpg";
+import projectImg17 from "../assets/projects/omnifood_cover.jpg";
+import projectImg18 from "../assets/projects/worldwise_cover.jpg";
+import projectImg19 from "../assets/projects/forkify_cover.jpg";
 // import projectImg3 from "../assets/projects/aspnet_crud_n_auth.jpg";
 // import projectImg from "../assets/projects/destate.jpeg";
 // import anotherImg from "../assets/DSC_3418.jpg";
@@ -28,7 +35,7 @@ const projects = [
     title: "dEstate: A MERN Full Stack Real Estate Application",
     description:
       "Developed a full-stack web application utilizing MERN stack, featuring user authentication, dynamic routing, and CRUD operations for listings, ensuring a seamless user experience.",
-    visitLink: "https://your-live-site.com",
+    visitLink: "https://destate-real-estate.vercel.app",
     githubLink: "https://github.com/your-repo",
   },
   {
@@ -37,20 +44,6 @@ const projects = [
     description: "A TypeScript/JavaScript-powered task management platform built with React and Node.js microservices for secure task tracking and workflow organization.",
     visitLink: "https://client-dusky-eight-76.vercel.app",
     githubLink: "https://github.com/TheBinaryNumberSystem/TaskFlow-TypeScript-App",
-  },
-  {
-    image: projectImg3,
-    title: "ASP.NET Core CRUD & Auth Suite",
-    description: "ASP.NET Core MVC & Web API — CRUD & Auth Suite Built a multi-project ASP.NET Core (.NET 8/10) showcase featuring full MVC CRUD workflows with Entity Framework Core and SQL Server, Cookie-based Authentication with BCrypt/Identity password hashing, Role-Based Access Control (Admin-protected actions), and a layered RESTful Web API with DTO validation, global exception middleware, and Swagger documentation.",
-    visitLink: "https://your-live-site.com",
-    githubLink: "https://github.com/your-repo",
-  },
-  {
-    image: projectImg4,
-    title: "ExamPDF — JSON-to-PDF MCQ Generator",
-    description: "It is a lightweight Python CLI tool built with ReportLab that validates structured JSON multiple-choice question banks and compiles them into formatted A4 study PDFs with bolded correct answers and explanations.",
-    visitLink: "https://github.com/TheBinaryNumberSystem/exam_prep_pdf_generator",
-    githubLink: "https://github.com/TheBinaryNumberSystem/exam_prep_pdf_generator",
   },
   {
     image: projectImg5,
@@ -135,6 +128,41 @@ const projects = [
     description: "It is a lightweight, browser-based React (JavaScript) code editor built with React, react-simple-code-editor, PrismJS, and Tailwind CSS. It features a clean VS Code Dark+ (prism-vsc-dark-plus) syntax-highlighted editing experience inside a macOS-inspired window with one-click clipboard copying.",
     visitLink: "https://astounding-starburst-f84922.netlify.app",
     githubLink: "https://github.com/TheBinaryNumberSystem/reactcodeeditor",
+  },
+  {
+    image: projectImg17,
+    title: "Omnifood — Never Cook Again!",
+    description: "Omnifood is a responsive landing page for an AI-powered daily healthy meal subscription service, built with HTML5, CSS3, and vanilla JavaScript and served locally via a zero-dependency Node.js static server.",
+    visitLink: "https://omnifoodbyabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Omnifood-Never_Cook_Again",
+  },
+    {
+    image: projectImg3,
+    title: "ASP.NET Core CRUD & Auth Web Apps",
+    description: "ASP.NET Core MVC & Web API — CRUD & Auth Suite Built a multi-project ASP.NET Core (.NET 8/10) showcase featuring full MVC CRUD workflows with Entity Framework Core and SQL Server, Cookie-based Authentication with BCrypt/Identity password hashing, Role-Based Access Control (Admin-protected actions), and a layered RESTful Web API with DTO validation, global exception middleware, and Swagger documentation.",
+    visitLink: "https://your-live-site.com",
+    githubLink: "https://github.com/your-repo",
+  },
+  {
+    image: projectImg4,
+    title: "ExamPDF — JSON-to-PDF MCQ Generator",
+    description: "It is a lightweight Python CLI tool built with ReportLab that validates structured JSON multiple-choice question banks and compiles them into formatted A4 study PDFs with bolded correct answers and explanations.",
+    visitLink: "https://github.com/TheBinaryNumberSystem/exam_prep_pdf_generator",
+    githubLink: "https://github.com/TheBinaryNumberSystem/exam_prep_pdf_generator",
+  },
+  {
+    image: projectImg18,
+    title: "WorldWise — Keep Track of Your Adventures!",
+    description: "WorldWise is an interactive travel-logging web app built with React, Vite, React Router, and Leaflet. Users can center the map on their current location, click anywhere on the world map to reverse-geocode a city, record visit dates and trip notes, and browse their saved cities and countries—backed by Netlify Functions and Neon Postgres for persistent cloud storage.",
+    visitLink: "https://worldwise-byabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/WorldWise---Keep_Track_of_Your_Adventures",
+  },
+  {
+    image: projectImg19,
+    title: "Forkify — Search Your Favourite Recipe",
+    description: "Forkify — Search Your Favourite Recipe is a responsive recipe search and management web application built with vanilla JavaScript (ES Modules, MVC architecture), Sass, and Parcel, powered by the Forkify API v2. Users can search across recipes with paginated results, view preparation times and ingredient lists, dynamically scale servings, bookmark favourites in localStorage, and upload custom recipes.",
+    visitLink: "https://forkifybyabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Forkify---Search_Your_Favourite_Recipe",
   },
 ];
 
