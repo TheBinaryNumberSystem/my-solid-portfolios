@@ -23,6 +23,8 @@ import projectImg16 from "../assets/projects/react_code_editor.jpg";
 import projectImg17 from "../assets/projects/omnifood_cover.jpg";
 import projectImg18 from "../assets/projects/worldwise_cover.jpg";
 import projectImg19 from "../assets/projects/forkify_cover.jpg";
+import projectImg20 from "../assets/projects/mapty_cover.jpg";
+import projectImg21 from "../assets/projects/cover copy.jpg";
 // import projectImg3 from "../assets/projects/aspnet_crud_n_auth.jpg";
 // import projectImg from "../assets/projects/destate.jpeg";
 // import anotherImg from "../assets/DSC_3418.jpg";
@@ -160,9 +162,16 @@ const projects = [
   {
     image: projectImg19,
     title: "Forkify — Search Your Favourite Recipe",
-    description: "Forkify — Search Your Favourite Recipe is a responsive recipe search and management web application built with vanilla JavaScript (ES Modules, MVC architecture), Sass, and Parcel, powered by the Forkify API v2. Users can search across recipes with paginated results, view preparation times and ingredient lists, dynamically scale servings, bookmark favourites in localStorage, and upload custom recipes.",
+    description: "Forkify is a responsive recipe search and management web application built with vanilla JavaScript (ES Modules, MVC architecture), Sass, and Parcel, powered by the Forkify API v2. Users can search across recipes with paginated results, view preparation times and ingredient lists, dynamically scale servings, bookmark favourites in localStorage, and upload custom recipes.",
     visitLink: "https://forkifybyabhishek.netlify.app",
     githubLink: "https://github.com/TheBinaryNumberSystem/Forkify---Search_Your_Favourite_Recipe",
+  },
+  {
+    image: projectImg21,
+    title: "Bankist — When Banking Meets Minimalist",
+    description: "A minimalist digital banking landing page built with HTML5, CSS3, and Vanilla JavaScript, featuring smooth navigation, scroll-reveal sections, lazy-loaded images, tabbed operations, a testimonials carousel, and an account sign-up modal.",
+    visitLink: "https://bankistbyabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Array_DOM_Bankist",
   },
 ];
 
