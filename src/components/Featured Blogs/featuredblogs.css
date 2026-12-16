@@ -2,12 +2,15 @@
    BLOG CARD CONTAINER
 ========================= */
 .blog-card {
+  display: flex;
   border: 1.5px solid #1a1a1a;
   border-radius: 20px;
   background: #fff;
   padding: 12px;
   box-shadow: 7px 7px 0px #000;
   cursor: pointer;
+  color: inherit;
+  text-decoration: none;
 
   /* ❌ removed transform animation */
   transition: box-shadow 0.18s ease;
@@ -58,9 +61,9 @@
 /* Title */
 .blog-card__title {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   font-weight: 700;
-  line-height: 1.35;
+  line-height: 1.4;
   color: #0f0f0f;
   letter-spacing: -0.01em;
   margin-bottom: 6px;
@@ -76,6 +79,7 @@
   font-size: 0.875rem;
   color: #6b7280;
   line-height: 1.6;
+  text-align: justify;
 
   display: -webkit-box;
   -webkit-line-clamp: 3;

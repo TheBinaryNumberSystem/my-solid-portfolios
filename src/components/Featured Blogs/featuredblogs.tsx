@@ -5,9 +5,15 @@ const FeaturedBlogs = (props: {
   title: string;
   description: string;
   readTime: string;
+  link: string;
 }) => {
   return (
-    <div class="blog-card d-flex flex-column h-100">
+    <a
+      href={props.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="blog-card d-flex flex-column h-100 text-decoration-none"
+    >
       <div class="blog-card__img-wrapper">
         <img
           src={props.coverImage}
@@ -21,7 +27,7 @@ const FeaturedBlogs = (props: {
         <p class="blog-card__desc">{props.description}</p>
         <p class="blog-card__read-time mb-0">{props.readTime}</p>
       </div>
-    </div>
+    </a>
   );
 };
 
