@@ -20,16 +20,14 @@ const ProjectCards: Component<ProjectCardsProps> = (props) => {
       }}
     >
       {/* Top Image */}
-      <img
-        src={props.image}
-        alt={props.title}
-        class="card-img-top rounded-4 project-card-image"
-        style={{
-          height: "180px",
-          "object-fit": "cover",
-        }}
-        loading="lazy"
-      />
+      <div class="rounded-4 project-card-image-wrapper">
+        <img
+          src={props.image}
+          alt={props.title}
+          class="card-img-top project-card-image"
+          loading="lazy"
+        />
+      </div>
 
       {/* Card Body */}
       <div class="card-body px-1 pt-3 project-card-body">

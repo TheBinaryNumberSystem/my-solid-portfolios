@@ -2,7 +2,7 @@ import FeaturedProjects from "../components/Featured Project/FeaturedProjects";
 import ProjectCards from "../components/Projects Cards/ProjectCards";
 import projectImg1 from "../assets/projects/destate_portfolio_cover_1.jpg";
 // import projectImg1 from "../assets/projects/destate_cover_3.jpg";
-import projectImg2 from "../assets/projects/taskflow_portfolio_cover.jpg";
+import projectImg2 from "../assets/projects/taskflow_cover_dark.jpg";
 // import projectImg2 from "../assets/projects/taskflow_ui_cover.jpg";
 import projectImg3 from "../assets/projects/aspnet_core_crud_auth_cover.jpg";
 // import projectImg3 from "../assets/projects/aspnet_crud_auth_thumbnail_1796889048930.jpg";
@@ -25,6 +25,13 @@ import projectImg18 from "../assets/projects/worldwise_cover.jpg";
 import projectImg19 from "../assets/projects/forkify_cover.jpg";
 import projectImg20 from "../assets/projects/mapty_cover.jpg";
 import projectImg21 from "../assets/projects/cover copy.jpg";
+import projectImg22 from "../assets/projects/bankist_app_cover.jpg";
+import projectImg23 from "../assets/projects/html_blog_cover.jpg";
+import projectImg24 from "../assets/projects/lisbon_chair_shop_cover.jpg";
+import projectImg25 from "../assets/projects/guess_my_number.jpg";
+import projectImg26 from "../assets/projects/modal_window.jpg";
+import projectImg27 from "../assets/projects/pig_game.jpg";
+import projectImg28 from "../assets/projects/next_portfolio_cover.jpg";
 // import projectImg3 from "../assets/projects/aspnet_crud_n_auth.jpg";
 // import projectImg from "../assets/projects/destate.jpeg";
 // import anotherImg from "../assets/DSC_3418.jpg";
@@ -42,10 +49,10 @@ const projects = [
   },
   {
     image: projectImg2,
-    title: "TaskFlow - Task Management System",
+    title: "TaskFlow — Task Management System",
     description: "A TypeScript/JavaScript-powered task management platform built with React and Node.js microservices for secure task tracking and workflow organization.",
     visitLink: "https://client-dusky-eight-76.vercel.app",
-    githubLink: "https://github.com/TheBinaryNumberSystem/TaskFlow-TypeScript-App",
+    githubLink: "https://github.com/TheBinaryNumberSystem/TaskFlow-Task_Management_System",
   },
   {
     image: projectImg5,
@@ -172,6 +179,55 @@ const projects = [
     description: "A minimalist digital banking landing page built with HTML5, CSS3, and Vanilla JavaScript, featuring smooth navigation, scroll-reveal sections, lazy-loaded images, tabbed operations, a testimonials carousel, and an account sign-up modal.",
     visitLink: "https://bankistbyabhishek.netlify.app",
     githubLink: "https://github.com/TheBinaryNumberSystem/Array_DOM_Bankist",
+  },
+  {
+    image: projectImg22,
+    title: "Bankist — Array Concept in JavaScript",
+    description: "Bankist App is a minimalist online banking web application built with HTML5, CSS3, and Vanilla JavaScript to practice core ES6+ Array methods (map, filter, reduce, find, some, sort) alongside Numbers, Dates, Intl formatting, and Timers (setTimeout/setInterval). It supports account login, live balance and summary calculations, money transfers, loan requests, movement sorting, and an auto-logout countdown across two versions (v1 for Array fundamentals and main for v2.0 with Intl & timers).",
+    visitLink: "https://bankistmain.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Bankist_App--Array_Concept_in_JS/tree/main",
+  },
+  {
+    image: projectImg23,
+    title: "The Code Magazine — HTML & CSS Blog",
+    description: "A static HTML5 and CSS3 magazine-style blog page built to practice semantic HTML, typography, and modern CSS layouts using Flexbox and CSS Grid, complete with standalone Flexbox and Grid playground pages.",
+    visitLink: "https://htmlcssblogpage.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/HTML-Blog",
+  },
+  {
+    image: projectImg24,
+    title: "Lisbon Chair Shop — Landing Page",
+    description: "A clean, modern static landing page for a Lisbon-based handcrafted chair shop, built with semantic HTML5 and CSS3. The layout uses CSS Grid and Flexbox for structured multi-column sections—including a hero showcase, core product highlights, a customer testimonial banner, and a bestselling chairs catalog (The Laid Back, The Worker Bee, and The Chair 4/2)—styled with Google Fonts (Inter) and inline SVG icons.",
+    visitLink: "https://chairshoplandingpage.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Chair-Shop-Landing-Page",
+  },
+  {
+    image: projectImg25,
+    title: "Guess My Number",
+    description: "Guess My Number! is a retro arcade-style number guessing game built with HTML5, CSS3, and vanilla JavaScript. Players try to guess a randomly generated secret number between 1 and 20, receiving instant high/low hints as their score counts down from 20, with session highscore tracking, dynamic win-state styling, and a one-click reset to play again.",
+    visitLink: "https://guessmynumberbyabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Guess_My_Number",
+  },
+  {
+    image: projectImg26,
+    title: "Interactive Modal Window",
+    description: "It is a lightweight UI component built with HTML5, CSS3, and vanilla JavaScript to demonstrate DOM manipulation and event handling. It lets users trigger a centered modal dialog from multiple buttons over a blurred backdrop overlay and dismiss it seamlessly via the close button, an outside overlay click, or the Escape key.",
+    visitLink: "https://modalwindowbyabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Modal_Window---Using_JS",
+  },
+  {
+    image: projectImg27,
+    title: "Pig Game — Two-Player Dice Game",
+    description: "Pig Game is an interactive two-player turn-based dice game built with HTML5, CSS3, and vanilla JavaScript. Players take turns rolling a six-sided die to accumulate round points—risking a roll of 1 that wipes their current turn score and passes the turn—or holding to bank their points toward the winning target of 100, complete with dynamic active-player highlighting, winner state styling, and instant game reset.",
+    visitLink: "https://pig-gamebyabhishek.netlify.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/Pig-Game",
+  },
+  {
+    image: projectImg28,
+    title: "Abhishek Goswami — Personal Portfolio with Next.js",
+    description: "This is a responsive multi-page personal portfolio website built with Next.js 13, React 18, Tailwind CSS, and Framer Motion. It features smooth page transitions, animated typography and milestone counters, an interactive skills showcase and education timeline, a project gallery, an articles page with hover previews, and a downloadable résumé.",
+    visitLink: "https://abhishekgoswamiportfolio.vercel.app",
+    githubLink: "https://github.com/TheBinaryNumberSystem/myPortfolio",
   },
 ];
 
