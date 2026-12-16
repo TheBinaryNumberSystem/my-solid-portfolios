@@ -23,7 +23,7 @@ import projectImg16 from "../assets/projects/react_code_editor.jpg";
 import projectImg17 from "../assets/projects/omnifood_cover.jpg";
 import projectImg18 from "../assets/projects/worldwise_cover.jpg";
 import projectImg19 from "../assets/projects/forkify_cover.jpg";
-import projectImg20 from "../assets/projects/mapty_cover.jpg";
+// import projectImg20 from "../assets/projects/mapty_cover.jpg";
 import projectImg21 from "../assets/projects/cover copy.jpg";
 import projectImg22 from "../assets/projects/bankist_app_cover.jpg";
 import projectImg23 from "../assets/projects/html_blog_cover.jpg";
