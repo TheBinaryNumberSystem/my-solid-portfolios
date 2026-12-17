@@ -2,15 +2,15 @@ import { createSignal, For, onCleanup, onMount, Show } from "solid-js";
 import FeaturedBlogs from "../components/Featured Blogs/featuredblogs";
 import BlogsSkeleton from "../components/BlogsSkeleton/BlogsSkeleton";
 import { usePageSkeleton } from "../hooks/usePageSkeleton";
-import blog1 from "../assets/blogs/first_blog.jpg";
-import blog2 from "../assets/blogs/second_blog.jpg";
-import article1 from "../assets/blogs/life_cycle_of_llm.png";
-import article2 from "../assets/blogs/abdul_kalam_sir.jpg";
-import article3 from "../assets/blogs/two_years_tcs.png";
-import article4 from "../assets/blogs/the_monk_book_reading.png";
 import AllArticles from "../components/Articles/AllArticles";
 import "./Blogs.css";
 import PageTransition from "../PageTransition";
+import blog1 from "../assets/blogs/first_blog-100kb.jpg";
+import blog2 from "../assets/blogs/second_blog-100kb.jpg";
+import article1 from "../assets/blogs/life_cycle_of_llm-100kb.jpeg";
+import article2 from "../assets/blogs/abdul_kalam_sir-100kb.jpg";
+import article3 from "../assets/blogs/two_years_tcs-100kb.jpeg";
+import article4 from "../assets/blogs/the_monk_book_reading-100kb.jpeg";
 
 export default function Blogs() {
   const featuredBlogs = [

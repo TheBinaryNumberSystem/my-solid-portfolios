@@ -1,7 +1,7 @@
 import { For, type Component } from "solid-js";
 import "./FeaturedProjects.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import projectImg from "../../assets/projects/nextgen_auth.jpeg";
+import projectImg from "../../assets/projects/nextgen_auth-100kb.jpeg";
 import SkeletonImage from "../Skeleton/SkeletonImage";
 
 const features = [
