@@ -1,12 +1,18 @@
+import { Show } from "solid-js";
 import aiprofile from "../assets/aiProfilePic.jpeg";
 import bulb from "../assets/light_icon.svg";
 import { LinkArrow } from "../components/Icons/icons";
+import HomeSkeleton from "../components/Skeleton/HomeSkeleton";
+import { usePageSkeleton } from "../hooks/usePageSkeleton";
 import PageTransition from "../PageTransition";
 import "./Home.css";
 
 export default function Home() {
+  const showSkeleton = usePageSkeleton([aiprofile, bulb]);
+
   return (
-    <div class="container-fluid home-wrapper mobile-min-vh-auto d-flex align-items-start align-items-lg-center px-0 pt-4 pt-lg-0 position-relative">
+    <Show when={!showSkeleton()} fallback={<HomeSkeleton />}>
+      <div class="container-fluid home-wrapper mobile-min-vh-auto d-flex align-items-start align-items-lg-center px-0 pt-4 pt-lg-0 position-relative">
       <div class="home-layout">
         <PageTransition>
           <div class="home-row">
@@ -68,5 +74,6 @@ export default function Home() {
         </PageTransition>
       </div>
     </div>
+    </Show>
   );
 }

@@ -35,8 +35,11 @@ import projectImg28 from "../assets/projects/next_portfolio_cover.jpg";
 // import projectImg3 from "../assets/projects/aspnet_crud_n_auth.jpg";
 // import projectImg from "../assets/projects/destate.jpeg";
 // import anotherImg from "../assets/DSC_3418.jpg";
-import { For } from "solid-js";
+import { createSignal, For, onCleanup, onMount, Show } from "solid-js";
+import ProjectsSkeleton from "../components/Skeleton/ProjectsSkeleton";
+import { usePageSkeleton } from "../hooks/usePageSkeleton";
 import PageTransition from "../PageTransition";
+import "./Projects.css";
 
 const projects = [
   {
@@ -232,9 +235,12 @@ const projects = [
 ];
 
 export default function Projects() {
+  const showSkeleton = usePageSkeleton([]);
+
   return (
     <PageTransition>
-      <div class="page-layout">
+      <Show when={!showSkeleton()} fallback={<ProjectsSkeleton />}>
+        <div class="page-layout">
         {/* Header */}
         <header class="mb-5 text-center mobile-single-line-header">
           <h1 class="fw-bold display-5 mb-3">Imagination into Reality</h1>
@@ -258,18 +264,50 @@ export default function Projects() {
           }}
         >
           <For each={projects}>
-            {(project) => (
-              <ProjectCards
-                image={project.image}
-                title={project.title}
-                description={project.description}
-                visitLink={project.visitLink}
-                githubLink={project.githubLink}
-              />
-            )}
+            {(project, index) => {
+              const [visible, setVisible] = createSignal(false);
+              let slotRef: HTMLDivElement | undefined;
+
+              onMount(() => {
+                if (!slotRef) return;
+                const observer = new IntersectionObserver(
+                  ([entry]) => {
+                    if (entry.isIntersecting) {
+                      setVisible(true);
+                      observer.disconnect();
+                    }
+                  },
+                  { threshold: 0.1 },
+                );
+                observer.observe(slotRef);
+                onCleanup(() => observer.disconnect());
+              });
+
+              return (
+                <div
+                  ref={slotRef}
+                  class="project-slot"
+                  classList={{ "is-visible": visible() }}
+                >
+                  <div
+                    class="project-reveal"
+                    style={{ "transition-delay": `${(index() % 3) * 80}ms` }}
+                  >
+                    <ProjectCards
+                      image={project.image}
+                      title={project.title}
+                      description={project.description}
+                      visitLink={project.visitLink}
+                      githubLink={project.githubLink}
+                    />
+                  </div>
+                </div>
+              );
+            }}
           </For>
         </div>
-      </div>
+        </div>
+      </Show>
     </PageTransition>
   );
 }

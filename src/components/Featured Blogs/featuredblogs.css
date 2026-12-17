@@ -42,8 +42,10 @@
   object-fit: cover;
   object-position: center;
 
-  /* ✅ smooth zoom */
-  transition: transform 0.3s ease;
+  /* ✅ smooth zoom + skeleton fade-in */
+  transition:
+    opacity 0.35s ease,
+    transform 0.3s ease;
 }
 
 /* ✅ ONLY image zoom on hover */
@@ -67,11 +69,23 @@
   color: #0f0f0f;
   letter-spacing: -0.01em;
   margin-bottom: 6px;
-  transition: text-decoration 0.2s ease-in-out;
 }
 
-.blog-card__title:hover {
-  text-decoration: underline;
+.blog-card__title-text {
+  display: inline;
+  padding-bottom: 2px;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 0% 2.5px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 0.65s ease;
+}
+
+.blog-card__title:hover .blog-card__title-text,
+.blog-card:focus-visible .blog-card__title-text {
+  background-size: 100% 2.5px;
 }
 
 /* Description */

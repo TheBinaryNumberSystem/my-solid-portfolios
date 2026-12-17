@@ -1,13 +1,15 @@
-import { createSignal, For, onCleanup, onMount } from "solid-js";
+import { createSignal, For, onCleanup, onMount, Show } from "solid-js";
 import FeaturedBlogs from "../components/Featured Blogs/featuredblogs";
+import BlogsSkeleton from "../components/BlogsSkeleton/BlogsSkeleton";
+import { usePageSkeleton } from "../hooks/usePageSkeleton";
 import blog1 from "../assets/blogs/first_blog.jpg";
 // import blog1 from "../assets/DSC_3418.jpg";
 import blog2 from "../assets/blogs/second_blog.jpg";
 // import blog2 from "../assets/DSC_3428.jpg";
 import article1 from "../assets/blogs/life_cycle_of_llm.png";
 import article2 from "../assets/blogs/abdul_kalam_sir.jpg";
-import article3 from "../assets/OR Gate.jpeg";
-import article4 from "../assets/Screenshot (1).jpeg";
+import article3 from "../assets/blogs/two_years_tcs.png";
+import article4 from "../assets/blogs/the_monk_book_reading.png";
 import AllArticles from "../components/Articles/AllArticles";
 import "./Blogs.css";
 import PageTransition from "../PageTransition";
@@ -41,29 +43,34 @@ export default function Blogs() {
     {
       title: "The Man Who Inspires Me",
       hoverImage: article2,
-      writtenDate: "Jan. 2026",
-      readTime: "15 minutes read",
+      writtenDate: "Sep. 2026",
+      readTime: "17 minutes read",
       link: "https://nisarfoundation.org/blog/dr-apj-abdul-kalam-biography",
     },
     {
-      title: "Lorem Ipsum Dolor Sit Amet Elit iheiu uefiusyf ueruiewy",
+      title: "Two Years at TCS: From Manual Testing to AI-Driven Automation (and Moving On)",
       hoverImage: article3,
-      writtenDate: "Dec. 2025",
+      writtenDate: "Dec. 2026",
       readTime: "4 minutes read",
-      link: "https://abhishekgoswamiportfolio.vercel.app/blogs",
+      link: "https://abhishekgoswami.hashnode.dev/two-years-at-tcs-from-manual-testing-to-ai-driven-automation-and-moving-on",
     },
     {
-      title: "Title-04",
+      title: "The First Self-Help Book That I Read Fully",
       hoverImage: article4,
-      writtenDate: "June 2026",
-      readTime: "12 minutes read",
-      link: "https://abhishekgoswamiportfolio.vercel.app/blogs",
+      writtenDate: "July 2026",
+      readTime: "11 minutes read",
+      link: "https://www.cobaltapp.io/en/blog/monk-who-sold-his-ferrari-summary-robin-sharma",
     },
   ];
 
+  const showSkeleton = usePageSkeleton(
+    featuredBlogs.map((blog) => blog.coverImage),
+  );
+
   return (
     <PageTransition>
-      <div class="page-layout blogs-page">
+      <Show when={!showSkeleton()} fallback={<BlogsSkeleton />}>
+        <div class="page-layout blogs-page">
         {/* Header */}
         <header class="mb-5 text-center mobile-single-line-header">
           <h1 class="fw-bold display-5 mb-3">Words Can Change The World!</h1>
@@ -137,7 +144,8 @@ export default function Blogs() {
             }}
           </For>
         </div>
-      </div>
+        </div>
+      </Show>
     </PageTransition >
   );
 }

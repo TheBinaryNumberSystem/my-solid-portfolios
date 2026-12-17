@@ -12,7 +12,7 @@ type ArticleProps = {
 const AllArticles = (props: ArticleProps) => {
   const [titleHovered, setTitleHovered] = createSignal(false);
   const [mousePos, setMousePos] = createSignal({ x: 0, y: 0 });
-  let rowRef: HTMLDivElement | undefined;
+  let rowRef: HTMLAnchorElement | undefined;
 
   const handleMouseMove = (e: MouseEvent) => {
     const rect = rowRef?.getBoundingClientRect();
@@ -21,7 +21,14 @@ const AllArticles = (props: ArticleProps) => {
   };
 
   return (
-    <div ref={rowRef} class="article-row" onMouseMove={handleMouseMove}>
+    <a
+      ref={rowRef}
+      href={props.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="article-row"
+      onMouseMove={handleMouseMove}
+    >
       <div
         class="preview-image"
         style={{
@@ -37,22 +44,23 @@ const AllArticles = (props: ArticleProps) => {
 
       <div class="row-content">
         <div class="article-left">
-          <a href={props.link} target="_blank" class="article-link">
+          <div class="article-title-wrap">
             <h5
               class="article-title fw-bold"
               classList={{ "title-underlined": titleHovered() }}
+              title={props.title}
               onMouseEnter={() => setTitleHovered(true)}
               onMouseLeave={() => setTitleHovered(false)}
             >
               {props.title}
             </h5>
-          </a>
+          </div>
           <p class="article-read">{props.readTime}</p>
         </div>
 
         <p class="article-date">{props.writtenDate}</p>
       </div>
-    </div>
+    </a>
   );
 };
 

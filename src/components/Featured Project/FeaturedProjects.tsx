@@ -2,6 +2,7 @@ import { For, type Component } from "solid-js";
 import "./FeaturedProjects.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import projectImg from "../../assets/projects/nextgen_auth.jpeg";
+import SkeletonImage from "../Skeleton/SkeletonImage";
 
 const features = [
   "Full-stack serverless auth with Next.js 16, Auth.js v5, Prisma, and Neon PostgreSQL.",
@@ -34,11 +35,10 @@ const FeaturedProjectCard: Component = () => {
                 <span class="browser-dot"></span>
               </div>
               <div class="browser-mockup-body">
-                <img
+                <SkeletonImage
                   src={projectImg}
-                  alt="dEstate MERN Real Estate Application"
-                  class="w-100 h-100 browser-mockup-img"
-                  loading="lazy"
+                  alt="NextGen Authentication System"
+                  imgClass="w-100 h-100 browser-mockup-img"
                 />
               </div>
             </div>

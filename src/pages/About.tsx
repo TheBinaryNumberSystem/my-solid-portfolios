@@ -1,4 +1,4 @@
-import type { Component } from "solid-js";
+import { Show, type Component } from "solid-js";
 import "./About.css";
 import profileImg from "../assets/DSC_3418.jpg";
 import Experience from "../components/Experience/Experience";
@@ -8,13 +8,18 @@ import Education from "../components/Education/Education";
 import Achievements from "../components/Achievements/Achievements";
 import ProfileFlip from "../components/ProfileFlip/ProfileFlip";
 import profileImg3 from "../assets/trump-donald-trump.gif";
+import AboutSkeleton from "../components/Skeleton/AboutSkeleton";
+import { usePageSkeleton } from "../hooks/usePageSkeleton";
 import PageTransition from "../PageTransition";
 // import Transition from "../components/Transition/Transition";
 
 const About: Component = () => {
+  const showSkeleton = usePageSkeleton([profileImg, profileImg3]);
+
   return (
     <PageTransition>
-      <div class="page-layout about-page">
+      <Show when={!showSkeleton()} fallback={<AboutSkeleton />}>
+        <div class="page-layout about-page">
         {/* Header */}
         <header class="mb-5 text-center mobile-single-line-header">
           <h1 class="fw-bold display-5 mb-3">Engineering Beyond Code!</h1>
@@ -94,7 +99,8 @@ const About: Component = () => {
         <Skills />
         <OperationalSkills />
         <Education />
-      </div>
+        </div>
+      </Show>
     </PageTransition>
   );
 };

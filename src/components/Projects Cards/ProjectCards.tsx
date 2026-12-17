@@ -1,6 +1,7 @@
 import type { Component } from "solid-js";
 import "./ProjectCards.css";
 import { LinkArrow } from "../Icons/icons";
+import SkeletonImage from "../Skeleton/SkeletonImage";
 
 type ProjectCardsProps = {
   image: string;
@@ -21,11 +22,10 @@ const ProjectCards: Component<ProjectCardsProps> = (props) => {
     >
       {/* Top Image */}
       <div class="rounded-4 project-card-image-wrapper">
-        <img
+        <SkeletonImage
           src={props.image}
           alt={props.title}
-          class="card-img-top project-card-image"
-          loading="lazy"
+          imgClass="card-img-top project-card-image"
         />
       </div>
 

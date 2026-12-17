@@ -1,0 +1,64 @@
+@import "./skeleton.css";
+
+.about-skeleton-heading {
+  width: 145px;
+  height: 30px;
+  margin-bottom: 18px;
+}
+
+.about-skeleton-paragraph {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.about-skeleton-line {
+  height: 14px;
+}
+
+.about-skeleton-line--full {
+  width: 100%;
+}
+
+.about-skeleton-line--94 {
+  width: 94%;
+}
+
+.about-skeleton-line--78 {
+  width: 78%;
+}
+
+.about-skeleton-avatar {
+  width: 23rem;
+  height: 23rem;
+  border-radius: 50%;
+  border: 3.5px solid #000;
+}
+
+.about-skeleton-stat-card {
+  border-radius: 8px;
+}
+
+.about-skeleton-stat-num {
+  width: 64px;
+  height: 36px;
+  margin: 0 auto 10px;
+}
+
+.about-skeleton-stat-label {
+  width: 76%;
+  height: 15px;
+  margin: 0 auto;
+}
+
+@media (max-width: 575.98px) {
+  .about-skeleton-avatar {
+    width: 17rem;
+    height: 17rem;
+  }
+}
+
+html.dark .about-skeleton-avatar {
+  border-color: #f5f5f5;
+}

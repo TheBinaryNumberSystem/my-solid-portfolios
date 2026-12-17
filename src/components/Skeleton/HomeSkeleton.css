@@ -1,0 +1,75 @@
+@import "./skeleton.css";
+
+.home-skeleton-img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: 520px;
+  border-radius: 1.25rem;
+}
+
+.home-skeleton-title-1 {
+  width: 92%;
+  height: 54px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.home-skeleton-title-2 {
+  width: 72%;
+  height: 54px;
+  border-radius: 10px;
+}
+
+.home-skeleton-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.35rem 0 1.85rem;
+}
+
+.home-skeleton-pill {
+  height: 36px;
+  border-radius: 9999px;
+}
+
+.home-skeleton-pill--1 {
+  width: 175px;
+}
+
+.home-skeleton-pill--2 {
+  width: 165px;
+}
+
+.home-skeleton-pill--3 {
+  width: 195px;
+}
+
+.home-skeleton-btn {
+  width: 148px;
+  height: 50px;
+  border-radius: 10px;
+}
+
+@media (max-width: 991.98px) {
+  .home-skeleton-text-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-skeleton-title-1,
+  .home-skeleton-title-2 {
+    height: 40px;
+  }
+
+  .home-skeleton-pills {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .home-skeleton-title-1,
+  .home-skeleton-title-2 {
+    height: 30px;
+  }
+}

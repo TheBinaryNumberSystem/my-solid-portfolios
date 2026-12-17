@@ -1,0 +1,28 @@
+@import "./skeleton.css";
+
+.skeleton-image-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.skeleton-image-placeholder {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  z-index: 1;
+}
+
+.skeleton-image-frame > .skeleton-image-el {
+  opacity: 0;
+  transition:
+    opacity 0.35s ease,
+    transform 0.3s ease-in-out;
+}
+
+.skeleton-image-frame > .skeleton-image-el.is-loaded {
+  opacity: 1;
+}
