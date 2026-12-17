@@ -29,6 +29,7 @@
   width: 78%;
 }
 
+.skeleton-block.about-skeleton-avatar,
 .about-skeleton-avatar {
   width: 23rem;
   height: 23rem;
@@ -50,13 +51,6 @@
   width: 76%;
   height: 15px;
   margin: 0 auto;
-}
-
-@media (max-width: 575.98px) {
-  .about-skeleton-avatar {
-    width: 17rem;
-    height: 17rem;
-  }
 }
 
 html.dark .about-skeleton-avatar {

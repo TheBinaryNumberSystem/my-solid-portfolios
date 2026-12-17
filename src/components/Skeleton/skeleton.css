@@ -1,4 +1,4 @@
-.skeleton-block {
+:where(.skeleton-block) {
   position: relative;
   overflow: hidden;
   border-radius: 6px;
@@ -22,12 +22,12 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .skeleton-block {
+  :where(.skeleton-block) {
     animation: none;
   }
 }
 
-html.dark .skeleton-block {
+html.dark :where(.skeleton-block) {
   background: linear-gradient(
     90deg,
     #3b3e4a 25%,
