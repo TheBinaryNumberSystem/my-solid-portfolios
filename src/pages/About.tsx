@@ -11,7 +11,6 @@ import profileImg3 from "../assets/trump-donald-trump.gif";
 import AboutSkeleton from "../components/Skeleton/AboutSkeleton";
 import { usePageSkeleton } from "../hooks/usePageSkeleton";
 import PageTransition from "../PageTransition";
-// import Transition from "../components/Transition/Transition";
 
 const About: Component = () => {
   const showSkeleton = usePageSkeleton([profileImg, profileImg3]);
@@ -83,10 +82,6 @@ const About: Component = () => {
   with technology. My goal is to keep learning, engineering meaningful
   solutions, and creating an impact through technology.
 </p>
-
-{/* <p class="text-justify fs-6">I believe great software is not just about writing code — it's about solving the right problems, ensuring quality, and continuously evolving with technology.</p>
-
-<p class="text-justify fs-6"><span class="fw-bold">My goal is to keep learning, engineering meaningful solutions, and creating an impact through technology.</span></p> */}
           </div>
 
           {/* Image */}

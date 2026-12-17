@@ -176,20 +176,6 @@
   color: rgb(68, 68, 68) !important;
 }
 
-/* .visit-btn {
-  display: inline-flex; 
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-  z-index: 1;
-  background: #212529;
-  color: #fff;
-  border: 2px solid #212529;
-  border-radius: 10px;
-  transition: color 0.3s ease;
-} */
-
 .visit-btn {
   display: inline-flex;
   align-items: center;
@@ -289,7 +275,6 @@ html.dark .visit-btn:hover {
 @media (max-width: 991.98px) {
   .text-mobile-start {
     text-align: justify !important;
-    /* text-align: left !important; */
   }
   .mobile-min-vh-auto {
     min-height: auto !important;

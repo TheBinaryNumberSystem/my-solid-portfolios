@@ -28,25 +28,6 @@ const Navbar: Component = () => {
 
   const closeMenu = () => setOpen(false);
 
-  // const handleNavigate = (e: MouseEvent, path: string) => {
-  //   e.preventDefault();
-  //   if (location.pathname === path) {
-  //     closeMenu();
-  //     return;
-  //   }
-
-  //   closeMenu();
-  //   setIsTransitioning(true);
-
-  //   setTimeout(() => {
-  //     navigate(path);
-  //     // Wait for remaining transition to finish
-  //     setTimeout(() => {
-  //       setIsTransitioning(false);
-  //     }, 1000);
-  //   }, 800);
-  // };
-
   const handleNavigate = (e: MouseEvent, path: string) => {
     e.preventDefault();
 
@@ -100,20 +81,6 @@ const Navbar: Component = () => {
       </button>
 
       {/* LEFT: Desktop navigation */}
-      {/* <ul class="nav-links desktop-only">
-        <li>
-          <a href="/">Home</a>
-        </li>
-        <li>
-          <a href="/about">About</a>
-        </li>
-        <li>
-          <a href="/projects">Projects</a>
-        </li>
-        <li>
-          <a href="/blogs">Blogs</a>
-        </li>
-      </ul> */}
       <ul class="nav-links desktop-only">
         <li>
           <A

@@ -38,10 +38,6 @@
   transition: width 0.7s ease;
 }
 
-/* .nav-links a:hover::after {
-  width: 100%;
-} */
-
 /* Desktop hover */
 .nav-links a:hover::after {
   width: 100%;

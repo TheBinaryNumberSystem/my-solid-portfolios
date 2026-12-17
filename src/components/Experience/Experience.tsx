@@ -45,8 +45,6 @@ const Experience = () => {
       <h2 class="display-4 fw-bold mb-5 text-center">Experience</h2>
 
       <div class="row justify-content-start justify-content-md-center mobile">
-        {/* <div class="col-md-8">
-         */}
         <div class="col-12 col-md-8 mx-md-auto">
           <div class="timeline" ref={timelineRef}>
             <div class="timeline-progress" ref={progressRef}></div>

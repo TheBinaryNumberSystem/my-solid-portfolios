@@ -23,7 +23,6 @@
 .project-card {
   position: relative;
   height: 410px;
-  /* height: 25rem; */
 }
 
 .project-card-body {
@@ -63,7 +62,6 @@
   position: relative;
   height: 410px;
   background-color: #dddddd;
-  /* background-color: #d0d0d0; */
   box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
   transition: transform 0.25s ease;
 }
@@ -71,8 +69,6 @@
 .project-card:hover {
   transform: translateY(-4px);
 }
-
-/* ///////////////////////////////////////////////////////// */
 
 .visit-btn {
   display: flex;
@@ -83,8 +79,6 @@
   z-index: 1;
   background: #212529;
   color: #fff;
-  /* background: #fff;
-  color: #212529; */
   border: 2px solid #212529;
   border-radius: 10px;
   transition: color 0.3s ease;
@@ -95,7 +89,6 @@
   position: absolute;
   inset: 0;
   width: 0;
-  /* background: #212529; */
   background: #fff;
   z-index: -1;
   transition: width 0.4s ease-in-out;
@@ -103,7 +96,6 @@
 
 .visit-btn:hover {
   color: #212529;
-  /* color: #fff; */
 }
 
 .visit-btn:hover::after {

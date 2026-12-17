@@ -82,10 +82,6 @@ const Education = () => {
                   North Tripura District Polytechnic
                 </h4>
                 <p class="text-muted mb-2 d-flex flex-column gap-1 mob-edu-course">
-                  {/* <span class="d-inline-flex align-items-center mob-edu-course">
-                    <RiOthersGraduationCapLine class="me-1" />
-                    Diploma in Electronics & Telecommunication Engineering
-                  </span> */}
                   <span class="d-inline-flex align-items-center">
                     <RiOthersGraduationCapLine class="me-1" />
                     <span class="full-text">

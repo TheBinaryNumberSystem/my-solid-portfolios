@@ -40,8 +40,6 @@ const Skills = () => {
 
   onMount(() => {
     const canvas = canvasRef;
-    // const ctx = canvas.getContext("2d");
-    // if (!ctx) return;
     const context = canvas.getContext("2d");
     if (!context) return;
 
@@ -51,11 +49,9 @@ const Skills = () => {
     const cy = canvas.height / 2;
 
     const rings = 5;
-    // const maxRadius = 620;
     const maxRadius = window.innerWidth <= 768 ? 595 : 620;
 
     const ringGap = maxRadius / rings;
-    // const yScale = 0.45;
     const yScale = window.innerWidth <= 768 ? 0.78 : 0.45;
     let startTime: number | null = null;
     const duration = 3000; // ms
@@ -198,7 +194,6 @@ const Skills = () => {
         <canvas
           ref={canvasRef}
           width={1200}
-          // height={650}
           height={window.innerWidth <= 768 ? 960 : 650}
           class="skills-canvas w-100 mobile-canvas"
         />

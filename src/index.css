@@ -105,9 +105,6 @@ html.dark .btn-outline-dark:hover {
   }
 }
 
-/* ========================================================================== */
-/* ========================================================================== */
-
 .transition-layer {
   position: fixed;
   top: 0;
@@ -125,7 +122,6 @@ html.dark .btn-outline-dark:hover {
 }
 
 .light {
-  /* background: #0e0f0e; */
   background: #8b8f8b;
   z-index: 1020;
 }

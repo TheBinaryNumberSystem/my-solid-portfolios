@@ -1,16 +1,12 @@
 import FeaturedProjects from "../components/Featured Project/FeaturedProjects";
 import ProjectCards from "../components/Projects Cards/ProjectCards";
 import projectImg1 from "../assets/projects/destate_portfolio_cover_1.jpg";
-// import projectImg1 from "../assets/projects/destate_cover_3.jpg";
 import projectImg2 from "../assets/projects/taskflow_cover_dark.jpg";
-// import projectImg2 from "../assets/projects/taskflow_ui_cover.jpg";
 import projectImg3 from "../assets/projects/aspnet_core_crud_auth_cover.jpg";
-// import projectImg3 from "../assets/projects/aspnet_crud_auth_thumbnail_1796889048930.jpg";
 import projectImg4 from "../assets/projects/exam_prep_pdf_gen.jpg";
 import projectImg5 from "../assets/projects/cover.jpg";
 import projectImg6 from "../assets/projects/react_pizza_menu_card.jpg";
 import projectImg7 from "../assets/projects/far_away_cover.jpg";
-// import projectImg7 from "../assets/projects/far_away.png";
 import projectImg8 from "../assets/projects/eat_n_split_cover_1796901272848.jpg";
 import projectImg9 from "../assets/projects/usepopcorn_cover_1796969581205.jpg";
 import projectImg10 from "../assets/projects/tab_component_1.jpg";
@@ -23,7 +19,6 @@ import projectImg16 from "../assets/projects/react_code_editor.jpg";
 import projectImg17 from "../assets/projects/omnifood_cover.jpg";
 import projectImg18 from "../assets/projects/worldwise_cover.jpg";
 import projectImg19 from "../assets/projects/forkify_cover.jpg";
-// import projectImg20 from "../assets/projects/mapty_cover.jpg";
 import projectImg21 from "../assets/projects/cover copy.jpg";
 import projectImg22 from "../assets/projects/bankist_app_cover.jpg";
 import projectImg23 from "../assets/projects/html_blog_cover.jpg";
@@ -32,9 +27,6 @@ import projectImg25 from "../assets/projects/guess_my_number.jpg";
 import projectImg26 from "../assets/projects/modal_window.jpg";
 import projectImg27 from "../assets/projects/pig_game.jpg";
 import projectImg28 from "../assets/projects/next_portfolio_cover.jpg";
-// import projectImg3 from "../assets/projects/aspnet_crud_n_auth.jpg";
-// import projectImg from "../assets/projects/destate.jpeg";
-// import anotherImg from "../assets/DSC_3418.jpg";
 import { createSignal, For, onCleanup, onMount, Show } from "solid-js";
 import ProjectsSkeleton from "../components/Skeleton/ProjectsSkeleton";
 import { usePageSkeleton } from "../hooks/usePageSkeleton";
@@ -48,7 +40,7 @@ const projects = [
     description:
       "Developed a full-stack web application utilizing MERN stack, featuring user authentication, dynamic routing, and CRUD operations for listings, ensuring a seamless user experience.",
     visitLink: "https://destate-real-estate.vercel.app",
-    githubLink: "https://github.com/your-repo",
+    githubLink: "https://github.com/TheBinaryNumberSystem/dEstate-real-estate-app",
   },
   {
     image: projectImg2,
@@ -148,12 +140,12 @@ const projects = [
     visitLink: "https://omnifoodbyabhishek.netlify.app",
     githubLink: "https://github.com/TheBinaryNumberSystem/Omnifood-Never_Cook_Again",
   },
-    {
+  {
     image: projectImg3,
     title: "ASP.NET Core CRUD & Auth Web Apps",
     description: "ASP.NET Core MVC & Web API — CRUD & Auth Suite Built a multi-project ASP.NET Core (.NET 8/10) showcase featuring full MVC CRUD workflows with Entity Framework Core and SQL Server, Cookie-based Authentication with BCrypt/Identity password hashing, Role-Based Access Control (Admin-protected actions), and a layered RESTful Web API with DTO validation, global exception middleware, and Swagger documentation.",
-    visitLink: "https://your-live-site.com",
-    githubLink: "https://github.com/your-repo",
+    visitLink: "https://github.com/TheBinaryNumberSystem/dotnet_mvc_crud_n_auth",
+    githubLink: "https://github.com/TheBinaryNumberSystem/dotnet_mvc_crud_n_auth",
   },
   {
     image: projectImg4,

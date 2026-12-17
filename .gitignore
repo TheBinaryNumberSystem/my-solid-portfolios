@@ -26,3 +26,4 @@ dist-ssr
 # Unused backup assets
 src/assets/old/
 src/assets/pi7-images-150kb/
+trash/
