@@ -134,6 +134,8 @@ html.dark .timeline-dot {
   .education-section .mob-edu-course {
     font-size: 0.78rem;
     white-space: normal;
+    align-items: flex-start !important;
+    gap: 0.45rem !important;
   }
 
   .education-section .mob-edu-course svg {

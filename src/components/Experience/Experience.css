@@ -101,6 +101,9 @@ html.dark .timeline-dot {
 
   .experience-section .mob-job-title {
     font-size: 0.8rem;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.45rem !important;
   }
 
   .experience-section .mob-location {

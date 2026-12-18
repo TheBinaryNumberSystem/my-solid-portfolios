@@ -79,7 +79,11 @@ const Achievements = () => {
       <div class="col-md-4">
         <div class="p-4 border rounded h-100">
           <h3 class="fw-bold display-6 mb-1">{meritCount()}</h3>
-          <p class="text-muted mb-0">Merit Positioned in Diploma Engineering</p>
+          <p class="text-muted mb-0">
+            Merit Positioned in Diploma{" "}
+            <span class="d-none d-md-inline">Engineering</span>
+            <span class="d-inline d-md-none">Engg.</span>
+          </p>
         </div>
       </div>
     </div>
